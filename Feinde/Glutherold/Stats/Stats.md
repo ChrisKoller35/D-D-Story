@@ -1,14 +1,13 @@
 # Der Glutherold – Statistiken
 
 Vorgazhuls zweites „Kind". Er tritt bei **8 Aufladungen** des
-Spiegelschilds aus der dunklen Aura des Dämons
+Schattenschilds aus der dunklen Aura des Dämons
 (→ `Feinde/Daemon-Vorgazhul/Faehigkeiten/Faehigkeiten.md`, Regel 4;
 → `Story/Erzaehler/02-Ritual-und-Daemon.md`). Ein teuflischer Krieger,
 gut zwei Meter groß, mit rissiger, aschegrauer bis dunkelroter Haut,
 feinen Glutlinien, zwei nach hinten gebogenen Hörnern und kurzen
 Flügeln. Er trägt einen grauen Kapuzenumhang wie die Kultisten und mit
-beiden Händen ein riesiges **Zweihandschwert aus schwarzem
-Spiegelglas**. Wer in die Klinge sieht, sieht sich selbst.
+beiden Händen ein riesiges **Zweihandschwert aus schwarzem Obsidian**. Wer in die Klinge sieht, sieht sich selbst.
 
 **Seine Aufgabe im Festsaal:** Er jagt die Helden, allen voran den,
 der Vorgazhul zuletzt getroffen hat. Er ist die Strafe dafür, dass die
@@ -21,7 +20,7 @@ rennen, nicht kämpfen.
 | | |
 |---|---|
 | Typ | Unhold (Teufel), Groß |
-| RK | 18 (Panzerplatten aus Spiegelglas) |
+| RK | 18 (Panzerplatten aus Obsidian) |
 | TP | 273 (26W10+130) |
 | Bewegung | 9 m, Flug 12 m (nur kurze Sprünge, kein Dauerflug) |
 | STR 22 (+6) | GES 12 (+1) |
@@ -36,10 +35,10 @@ rennen, nicht kämpfen.
 **Magieresistenz:** Vorteil auf Rettungswürfe gegen Zauber und andere
 magische Effekte.
 
-**Kein Spiegel:** Treffer auf den Glutherold werden **nicht**
+**Keine Reflexion:** Treffer auf den Glutherold werden **nicht**
 reflektiert und geben **keine Aufladung**.
 
 **Gebunden an Vorgazhul:** Verlässt Vorgazhul die Halle oder kommt der
-Weltenspiegel, zerspringt der Glutherold samt Klinge zu Scherben.
+Weltenfinsternis, zerspringt der Glutherold samt Klinge zu Obsidiansplittern.
 
 Fähigkeiten → `../Faehigkeiten/Faehigkeiten.md`

@@ -18,10 +18,10 @@ dem sie vertraut hat (Bruder Edrik).
 
 **Funktion in der Story:**
 - Weiß zuerst NICHT, was die Helden in Thalendor gesehen haben – sie
-  muss **erst recherchieren** (halber Tag) und findet dann die
+  muss **erst recherchieren** (eine Stunde) und findet dann die
   5.000 Jahre alten Steintafeln (→ `Story/Spieler/Handout-Hinweise-Baldir.md`).
 - Erkennt dabei, dass die gestohlenen Reliquien genau die vier
-  Waffen gegen den Spiegelherrn sind.
+  Waffen gegen den Schattenherrn sind.
 - Erzählt von Diebstahl, Verfolgung und der verschollenen Kompanie
   (20 Mann) und gibt die Quest zur Hammerfeste samt Festungsplan und
   Küstenkarte.

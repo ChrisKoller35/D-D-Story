@@ -1,4 +1,4 @@
-# Story-Gesamt: Der Spiegeldämon
+# Story-Gesamt: Der Schattendämon
 
 Die komplette Geschichte in Reihenfolge. Zu jedem Abschnitt steht,
 **welcher Block in welchem Ordner liegt**. Details und die
@@ -67,8 +67,8 @@ das Tor öffnet sich **mitten auf der Party**. Wenn es eskaliert, gibt
 es hier das größte Gemetzel. Das Ritual lässt sich **nicht
 aufhalten**: Es bricht das 5.000 Jahre alte
 Siegel unter der Festhalle, und der Dämon **Vorgazhul, der
-Spiegelherr** erscheint – **unendlich stark** und geschützt durch den
-**Spiegelschild**:
+Schattenherr** erscheint – **unendlich stark** und geschützt durch den
+**Schattenschild**:
 
 - **Er greift nicht an.** Er ist noch nicht ganz in der Welt
   angekommen und wartet.
@@ -79,7 +79,7 @@ Spiegelherr** erscheint – **unendlich stark** und geschützt durch den
 - Bei **4 und 8 Aufladungen** ruft er seine „Kinder" aus der Aura: den
   **Knochensichler** (HG 11, geht auf den Verwundetsten los, bleibt im Saal) und den
   **Glutherold** (HG 14, jagt Helden). Treffer auf die beiden werden
-  nicht gespiegelt.
+  nicht reflektiert.
 - Der Schild hat **10 Aufladungen**; jeder Treffer lädt ihn um 1 auf,
   dazu Hunger (+1 pro Runde, solange Menschen im Saal sind; danach
   +1 pro Stunde).
@@ -93,7 +93,7 @@ Spiegelherr** erscheint – **unendlich stark** und geschützt durch den
 - Dämon: `Feinde/Daemon-Vorgazhul/` (Stats, Faehigkeiten, Ultimative-Faehigkeiten)
 - Ritualist: `Feinde/Ritualist-Malrik/` (Stats, Faehigkeiten)
 - Kultisten (Handlanger): `Feinde/Kultisten/`
-- Spiegelbrut (Begleiter im Festsaal): `Feinde/Knochensichler/`, `Feinde/Glutherold/`
+- Schattenbrut (Begleiter im Festsaal): `Feinde/Knochensichler/`, `Feinde/Glutherold/`
 
 ## Akt 3: Der Traum und das Erwachen
 
@@ -142,11 +142,11 @@ zurückholen kann. Die Versuchung, es früh zu nehmen, ist Absicht.
 
 In Baldir muss die **Archivarin Nerida** erst nachschauen, was das
 für ein Wesen ist. Sie findet uralte Steintafeln: Vor etwa **5.000
-Jahren** wurde der Spiegelherr schon einmal versiegelt – mit **200
+Jahren** wurde der Schattenherr schon einmal versiegelt – mit **200
 Magiern** und **vier Kämpfern**, die mit vier magischen Gegenständen
 an vorderster Front standen. Es gelang nur knapp. Die Gegenstände
 wurden unter dem Gezeitenturm verwahrt, im **Gewölbe der Vier**, das
-zugleich die Grabstätte der vier Kämpfer ist – bis der Spiegelkult sie
+zugleich die Grabstätte der vier Kämpfer ist – bis der Kult der Dunkelheit sie
 vor sechs Wochen **stahl**. Die Diebe ruderten nach Süden, die
 Turmwache jagte sie über Land, sah sie in der Bucht unter dem Grauhorn
 anlanden und verlor sie am Tor der **Hammerfeste**, einer verlassenen
@@ -184,24 +184,24 @@ fragt, hört noch einmal vom Wunder, falls es noch da ist.
   (Steinschleicher, Hoehlentroll-Brecher, Boss Steinwyrm-Gorrum mit
   Ultimative-Faehigkeiten)
 - Belohnungen aus dem Dungeon: `Belohnungen/Seltene/`
-  (Klinge-der-Stille, Siegel-des-Spiegelbrechers, Amulett-der-Traumwache,
+  (Klinge-der-Stille, Siegel-des-Schattenbrechers, Amulett-der-Traumwache,
   Mantel-der-Gezeiten – je mit Unterordner `Effekte/`)
 
 ## Akt 7: Rückkehr und Endkampf
 
 Mit der Ausrüstung kehren die Helden nach Thalendor zurück. Vorgazhul
-ist jetzt **angekommen**: Der Spiegelschild wirkt nicht mehr, dafür
-**greift er an** – mit neuen, starken Angriffen (Spiegelgriff,
-Spiegelgefängnis, Scherbenregen, Glasdiener). Sein **Spiegelkern**
+ist jetzt **angekommen**: Der Schattenschild wirkt nicht mehr, dafür
+**greift er an** – mit neuen, starken Angriffen (Schattengriff,
+Schattenkerker, Schattenklingen, Schattendiener). Sein **Schattenkern**
 lässt ihn regenerieren und nach 0 TP wieder zusammensetzen. Das
-**Siegel des Spiegelbrechers** bricht den Kern, die **Klinge der
+**Siegel des Schattenbrechers** bricht den Kern, die **Klinge der
 Stille** stoppt seine Regeneration – erst dadurch wird der Dämon
 besiegbar. Nach dem Sieg erscheint Phae ein letztes Mal und fragt
 von selbst nach dem Wunder: Ist es noch da, können die Helden **alle
 Toten von Thalendor** zurückholen, das vollkommene Ende.
 
 - Erzähler-Kapitel: `Story/Erzaehler/07-Finale.md`
-- Hauptquest-Übersicht: `Quests/Hauptquest-Der-Spiegeldaemon.md`
+- Hauptquest-Übersicht: `Quests/Hauptquest-Der-Schattendaemon.md`
 - Endkampf-Werte des Dämons: `Feinde/Daemon-Vorgazhul/Stats/Stats.md`
   (Abschnitte „Akt 7, Phase 1" und „Akt 7, Phase 2")
 
@@ -216,7 +216,7 @@ Toten von Thalendor** zurückholen, das vollkommene Ende.
 | **Gebannt** | Wie Sieg, aber mit heiliger Magie gebannt statt getötet. Rückkehr-Haken für später. | Kapitel 7, Szenario H |
 | **Die Retter von Thalendor** | 2. Durchlauf: Die ganze Stadt wurde evakuiert, aber die Helden kämpfen trotzdem und sterben. Kein Sieg über den Dämon, aber jeder Mensch lebt. Bittersüß, aber geschafft. Die Kuppel wächst weiter – Stoff für eine neue Kampagne mit neuen Helden. | Kapitel 3, Szenario H |
 | **Einer bleibt wach** | Das Finale geht verloren, nur der Träger des Amuletts der Traumwache überlebt. | Kapitel 7, Szenario I |
-| **Der Spiegel gewinnt** | 2. Durchlauf: Die Helden sterben, ohne die Stadt evakuiert zu haben. Düster. Gib vorher jede Chance. | Kapitel 2/3 |
+| **Die Dunkelheit gewinnt** | 2. Durchlauf: Die Helden sterben, ohne die Stadt evakuiert zu haben. Düster. Gib vorher jede Chance. | Kapitel 2/3 |
 
 ---
 

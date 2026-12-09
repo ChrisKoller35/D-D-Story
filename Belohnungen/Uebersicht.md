@@ -2,8 +2,8 @@
 
 ## Die vier seltenen Gegenstände (die Vier Reliquien)
 
-Die Werkzeuge der vier Kämpfer, die den Spiegelherrn vor 5.000 Jahren
-aufhielten (Serenya, Torvan, Ilwe, Maren). Vom Spiegelkult aus dem
+Die Werkzeuge der vier Kämpfer, die den Schattenherrn vor 5.000 Jahren
+aufhielten (Serenya, Torvan, Ilwe, Maren). Vom Kult der Dunkelheit aus dem
 Gewölbe der Vier unter dem Gezeitenturm gestohlen (wo die Vier auch
 begraben liegen), von den Helden aus der Tresorkammer der Hammerfeste
 zurückgeholt (→ `Dungeon/Hammerfeste-Grauhorn/Beschreibung.md`, Raum 7). Jeder hat
@@ -11,9 +11,9 @@ einen eigenen Ordner mit Beschreibung und Unterordner **Effekte/**:
 
 | Gegenstand | Kurz | Ordner |
 |---|---|---|
-| Klinge der Stille | Schwert, das der Spiegel nicht „hört"; stoppt Regeneration, Zone der Stille | `Seltene/Klinge-der-Stille/` |
-| Siegel des Spiegelbrechers | Zerbricht Vorgazhuls Spiegelkern (Ritual) | `Seltene/Siegel-des-Spiegelbrechers/` |
-| Amulett der Traumwache | Negiert seine Spiegelkünste, schützt 1× vor dem Tod | `Seltene/Amulett-der-Traumwache/` |
+| Klinge der Stille | Schwert, das die Dunkelheit nicht „hört"; stoppt Regeneration, Zone der Stille | `Seltene/Klinge-der-Stille/` |
+| Siegel des Schattenbrechers | Zerbricht Vorgazhuls Schattenkern (Ritual) | `Seltene/Siegel-des-Schattenbrechers/` |
+| Amulett der Traumwache | Negiert seine Schattenkünste, schützt 1× vor dem Tod | `Seltene/Amulett-der-Traumwache/` |
 | Mantel der Gezeiten | Bewegung wie Wasser; durchdringt die Kuppel | `Seltene/Mantel-der-Gezeiten/` |
 
 **Verteilungs-Tipp:** Klinge → Nahkämpfer; Siegel → wer im Finale
@@ -41,8 +41,8 @@ in `Festpreise.md`.
 - Hammerfeste: 3 große Heiltränke, Archivzugang; für Spuren der
   Kompanie oder Jannik: Grims Boot, das Hakenseil und Baldirs Dank
   (→ `Quests/Quest-Die-Hammerfeste.md`)
-- Die Gespiegelte: 25 Gold, Priesterinnen-Segen, Jolas Fenster-Blick
-  (→ `Quests/Nebenquest-Die-Gespiegelte.md`)
+- Die Erloschene: 25 Gold, Priesterinnen-Segen, Jolas Fenster-Blick
+  (→ `Quests/Nebenquest-Die-Erloschene.md`)
 - Schmuggler: 50 Gold, 2 Heiltränke, 2 Flaschen Brandöl, Lenes Notizbuch
   (→ `Quests/Nebenquest-Schmuggler.md`)
 

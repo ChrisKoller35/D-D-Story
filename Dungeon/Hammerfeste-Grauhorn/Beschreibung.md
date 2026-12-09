@@ -6,7 +6,7 @@ Jahrhunderten gaben die Zwerge sie auf, als „etwas von unten" in ihre
 Tiefenhalle brach (→ Boss Gorrum). Heute hausen hier ein Clan
 **Steinschleicher** (Felsgoblins), ihr angeketteter Höhlentroll
 **Brecher** und ganz unten der **Steinwyrm Gorrum**. Hierher flohen
-die fünf Diebe des Spiegelkults mit den Vier Reliquien
+die fünf Diebe des Kults der Dunkelheit mit den Vier Reliquien
 (→ `Story/Erzaehler/05-Baldir.md`).
 
 **Jederzeit zugänglich, kein Timer.** Das Bergtor steht offen. Wer

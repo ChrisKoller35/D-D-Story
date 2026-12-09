@@ -7,10 +7,9 @@ Nerida kann zu fast jedem historischen Thema der Küstenregion nach
 Sie beantwortet eine Geschichts-/Arkana-Frage der Gruppe pro Tag, als
 wäre eine 25 gewürfelt worden.
 
-**Ausnahme Spiegelherr:** Hier dauert die Suche einen halben Tag,
+**Ausnahme Schattenherr:** Hier dauert die Suche eine Stunde,
 weil die Quelle 5.000 Jahre alt ist (Steintafeln in einer toten
-Küstensprache, die nur sie lesen kann). Helfende Helden verkürzen die
-Suche (→ `Story/Erzaehler/05-Baldir.md`, Schritt 1).
+Küstensprache, die nur sie lesen kann). Helfende Helden finden selbst ein Bruchstück (→ `Story/Erzaehler/05-Baldir.md`, Schritt 1).
 
 ## Der Festungsplan
 
@@ -30,7 +29,7 @@ die drei Heiltränke an.
 ## Siegelkunde (Story-Hilfe)
 
 Zeigen ihr die Helden nach dem Dungeon das **Siegel des
-Spiegelbrechers**, erklärt sie dessen Aktivierung (3-Runden-Ritual)
+Schattenbrechers**, erklärt sie dessen Aktivierung (3-Runden-Ritual)
 korrekt – die eingebaute Absicherung, falls die Gruppe die
 Item-Beschreibungen übersieht
-(→ `Belohnungen/Seltene/Siegel-des-Spiegelbrechers/Effekte/`).
+(→ `Belohnungen/Seltene/Siegel-des-Schattenbrechers/Effekte/`).

@@ -192,7 +192,7 @@ gegangen sind.
 - Optionaler kleiner Hinweis: Vor einer Woche wollten sie einen
   **grauen Pilger** auf der Straße ausrauben. Er hat sie nur angesehen,
   und in seinem Ärmel glänzte etwas Schwarzes. Seitdem hat Hanne
-  Albträume von Spiegeln. (→ Malrik)
+  Albträume von lächelnden Schatten. (→ Malrik)
 
 **Zurück zum Fest:** Bringen die Helden die Räuber (oder das
 Diebesgut) nach Thalendor, sind sie am Abend die Stars: Baldric lässt

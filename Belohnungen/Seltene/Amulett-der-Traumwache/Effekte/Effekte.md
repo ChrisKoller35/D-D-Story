@@ -9,12 +9,12 @@ auf. Immunität gegen magischen Schlaf und Alpträume (auch gegen
 albtraumverursachende Effekte). Lange Rasten werden nie unterbrochen
 gewertet, solange der Träger nicht selbst kämpft.
 
-## Traumwache (1× pro Kampf – gegen Vorgazhuls Spiegelkünste)
+## Traumwache (1× pro Kampf – gegen Vorgazhuls Schattenkünste)
 
 Als **Reaktion**, wenn der Träger oder ein Verbündeter in 9 m von
-einem dieser Effekte Vorgazhuls betroffen wird: **Spiegelgefängnis,
+einem dieser Effekte Vorgazhuls betroffen wird: **Schattenkerker,
 Dein schlechtestes Ich, Verhöhnen** oder der Teleport des
-**Spiegelkabinetts**
+**Schattenspiels**
 (→ `Feinde/Daemon-Vorgazhul/Faehigkeiten/Faehigkeiten.md`, Teil 2):
 Der Lichtpunkt im Mondstein flammt auf – **der Effekt wird für dieses
 Ziel negiert**.

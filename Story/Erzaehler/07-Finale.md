@@ -5,17 +5,17 @@ allen vier seltenen Gegenständen.**
 
 ## Was sich seit Akt 2 geändert hat (wichtig!)
 
-Vorgazhul hat seine 10 Aufladungen bekommen, der Weltenspiegel hat
+Vorgazhul hat seine 10 Aufladungen bekommen, die Weltenfinsternis hat
 alles im Umkreis von 1 km getötet – **er ist in der Welt
 angekommen**. Damit gilt:
 
-- **Der Spiegelschild wirkt nicht mehr.** Keine Reflexion, keine
+- **Der Schattenschild wirkt nicht mehr.** Keine Reflexion, keine
   Aufladungen, keine Ultra-Schlimm-Tabelle, keine Heil-Strafe, keine
-Spiegelbrut.
+Schattenbrut.
 - **Er greift jetzt an** – mit neuen, starken Angriffen
   (→ `Feinde/Daemon-Vorgazhul/Faehigkeiten/Faehigkeiten.md`, Teil 2).
 - **Er ist verwundbar, aber nicht sterblich**, solange sein
-  **Spiegelkern** hält (Regeneration, setzt sich nach 0 TP wieder
+  **Schattenkern** hält (Regeneration, setzt sich nach 0 TP wieder
   zusammen). Erst das Siegel-Ritual macht ihn sterblich.
 - Warum vier Helden schaffen können, wofür es damals 200 Magier
   brauchte: Damals war er schon lange in der Welt und riesig
@@ -27,13 +27,12 @@ Spiegelbrut.
 Akt 2 gelernt: „Nie angreifen!" Jetzt müssen sie angreifen. Signale:
 Keine Aufladungs-Marker auf dem Tisch. Er greift **zuerst** an. Er
 sagt: „Jetzt bin ich da. Jetzt darf ich zurückgeben." Und Neridas
-Satz von der Tafel: „Als sein Spiegel zerbrochen war, da war er nur
+Satz von der Tafel: „Als sein Schatten zerrissen war, da war er nur
 noch ein Dämon – und Dämonen kann man bezwingen."
 
 ## Rückkehr nach Thalendor
 
-Die Spiegelkuppel ist gewachsen – verspiegelte Felder, in denen die
-Spiegelbilder der Reisenden eine Sekunde zu spät reagieren. Der
+Die Kuppel der Dunkelheit ist gewachsen – Felder aus Finsternis, in denen die Schatten der Reisenden eine Sekunde zu spät folgen. Der
 **Mantel der Gezeiten** (→ `Belohnungen/Seltene/Mantel-der-Gezeiten/`)
 erlaubt der Gruppe, die Kuppel zu durchschreiten (der Träger zieht die
 Gruppe wie durch Wasser hindurch).
@@ -46,42 +45,42 @@ Baldric bittet: „Bringt uns unsere Stadt zurück." Haben die Helden
 niemanden gerettet, stehen hier nur ein paar Flüchtlinge aus den
 geschluckten Dörfern.
 
-**In der Kuppel:** Thalendor ist still. Alle, die beim Weltenspiegel
-in der Stadt waren, stehen als **gläserne Gespiegelte** in den Straßen
+**In der Kuppel:** Thalendor ist still. Alle, die bei der Weltenfinsternis
+in der Stadt waren, stehen als **kohlschwarze Erloschene** in den Straßen
 – mitten in der Bewegung erstarrt. Vorgazhul residiert in der
-Festhalle, „und er redet mit den Spiegeln".
+Festhalle, „und er redet mit den Schatten".
 
 ## Der Endkampf – Ablauf in zwei Phasen
 
 → Alle Werte: `Feinde/Daemon-Vorgazhul/Stats/Stats.md`
 
-**Phase 1 – Der Angekommene (Spiegelkern intakt):** Er kämpft mit
-voller Wucht (Spiegelgriff, Spiegelgefängnis, Scherbenregen, Dein
-schlechtestes Ich, Glasdiener, legendäre Aktionen). Er regeneriert
+**Phase 1 – Der Angekommene (Schattenkern intakt):** Er kämpft mit
+voller Wucht (Schattengriff, Schattenkerker, Schattenklingen, Dein
+schlechtestes Ich, Schattendiener, legendäre Aktionen). Er regeneriert
 15 TP pro Zug und setzt sich nach 0 TP wieder zusammen. Die Helden
 haben die Werkzeuge:
 
-- **Siegel des Spiegelbrechers**: Ritualaktion (3 Aktionen, auch
+- **Siegel des Schattenbrechers**: Ritualaktion (3 Aktionen, auch
   verteilt auf mehrere Helden) in Vorgazhuls Nähe → **zerbricht den
-  Spiegelkern dauerhaft**. → `Belohnungen/Seltene/Siegel-des-Spiegelbrechers/Effekte/`
+  Schattenkern dauerhaft**. → `Belohnungen/Seltene/Siegel-des-Schattenbrechers/Effekte/`
 - **Klinge der Stille**: Treffer unterdrücken seine Regeneration und
   lösen sein Echo der Tat nicht aus; 1× pro Kampf „Zone der Stille"
   gegen seine Stimme. → `Belohnungen/Seltene/Klinge-der-Stille/Effekte/`
 - **Amulett der Traumwache**: Negiert 1×/Kampf eine seiner
-  Spiegelkünste und schützt den Träger 1× vor dem Tod.
+  Schattenkünste und schützt den Träger 1× vor dem Tod.
   → `Belohnungen/Seltene/Amulett-der-Traumwache/Effekte/`
 - **Mantel der Gezeiten**: Mobilität/Rettung, Gezeitenstoß.
   → `Belohnungen/Seltene/Mantel-der-Gezeiten/Effekte/`
 
-Bei der 2. Siegel-Aktion (oder seinem ersten Zerspringen) löst er das
-**Spiegelkabinett** aus
+Bei der 2. Siegel-Aktion (oder seinem ersten Zerfallen) löst er das
+**Schattenspiel** aus
 (→ `Feinde/Daemon-Vorgazhul/Ultimative-Faehigkeiten/`).
 
-**Phase 2 – Der Gebrochene Spiegel:** Sobald das Siegel-Ritual
-vollendet ist, zerspringt der Kern. Keine Regeneration mehr, RK 17,
+**Phase 2 – Der Gebrochene Schatten:** Sobald das Siegel-Ritual
+vollendet ist, zerbricht der Kern. Keine Regeneration mehr, RK 17,
 er behält seine aktuellen TP – jetzt kann er sterben. Er bekommt zum
-ersten Mal Angst. Es bleiben die Ultimativen der Phase 2 (Splittersturm,
-Letztes Spiegelbild).
+ersten Mal Angst. Es bleiben die Ultimativen der Phase 2 (Schattensturm,
+Letzter Schatten).
 
 ---
 
@@ -106,8 +105,7 @@ Moment.
 ### Szenario B · ➖ Leichte Abweichung: Sie vergessen/missverstehen die Gegenstände
 
 Passiert öfter als man denkt. Einbau-Hilfen: Serenyas Geist (ihr Bett
-im Gewölbe der Vier war leer) erscheint beim ersten Zerspringen kurz
-im zersprungenen Glas und flüstert die Funktion des Siegels. Oder das Siegel beginnt zu glühen und zieht in
+im Gewölbe der Vier war leer) erscheint beim ersten Zerfallen kurz in seiner Dunkelheit und flüstert die Funktion des Siegels. Oder das Siegel beginnt zu glühen und zieht in
 Richtung Dämon. Niemals die Items „automatisch" wirken lassen –
 Hinweise ja, Autopilot nein.
 
@@ -120,10 +118,8 @@ Siegelträger in Ruhe das Ritual wirkt. Belohne das!
 
 ### Szenario D · ➖ Leichte Abweichung: Sie bereiten die Festhalle vor
 
-Spiegel verhängen oder zerschlagen, bevor der Kampf beginnt (etwa
-durch einen Schleichtrupp über den Kellerausgang): Vorgazhul hat
-weniger Ziele für Splittersprung und setzt sich nach dem Zerspringen
-an einer der wenigen übrigen Flächen zusammen – die Helden wissen
+Die Halle ausleuchten, bevor der Kampf beginnt (Fackeln, Lichtzauber, alle Kronleuchter anzünden, etwa durch einen Schleichtrupp über den Kellerausgang): Vorgazhul hat
+weniger Ziele für Schattensprung und setzt sich nach dem Zerfallen in einem der wenigen übrigen Schatten zusammen – die Helden wissen
 dann, wo. Belohne Vorbereitung.
 
 ### Szenario E · ➖ Leichte Abweichung: Sie greifen NICHT an (Lektion aus Akt 2 falsch übertragen)
@@ -132,7 +128,7 @@ Sehr wahrscheinlich bei vorsichtigen Gruppen! Sie stehen da, reden,
 warten auf die Aufladungs-Marker. Lass ihn diesmal zuschlagen – hart
 und sofort. Lege demonstrativ **keine** Marker auf den Tisch. Wer das
 Siegel trägt, spürt: Das Siegel wird warm und zieht zum Dämon. Spätestens
-nach seinem ersten Spiegelgriff ist allen klar, dass die Regeln andere
+nach seinem ersten Schattengriff ist allen klar, dass die Regeln andere
 sind.
 
 ### Szenario F · ➖ Leichte Abweichung: Sie bringen Verstärkung mit
@@ -140,9 +136,9 @@ sind.
 Die Gruppe wirbt Baldirer Turmwachen, Flüchtlinge oder Grims
 Fischer an (vielleicht weil die Tafeln von 200 Magiern sprachen).
 Lass es zu, aber klein: Die Kuppel lässt mit dem Mantel nur 6
-Kreaturen pro Durchgang hindurch. Helfer binden die **Glasdiener**
+Kreaturen pro Durchgang hindurch. Helfer binden die **Schattendiener**
 (je 2 Helfer halten einen Diener auf), gegen Vorgazhul selbst sind sie
-nutzlos – und ein Helfer, der zum Glasdiener wird, ist ein harter
+nutzlos – und ein Helfer, der zum Schattendiener wird, ist ein harter
 Moment.
 
 **🔀 Ganz andere Verläufe**
@@ -188,8 +184,8 @@ Helden.
 
 ## Nach dem Sieg
 
-- Die Spiegelkuppel zerfällt wie Morgennebel; Thalendor ist gezeichnet,
-  aber frei. Die Gespiegelten bleiben Glas – wer gerettet wurde, kehrt
+- Die Kuppel der Dunkelheit zerfällt wie Morgennebel; Thalendor ist gezeichnet,
+  aber frei. Die Erloschenen bleiben schwarz und kalt – wer gerettet wurde, kehrt
   aus dem Lager zurück. Das Fest wird neu gefeiert – diesmal zu Ehren
   der Helden. (Es sei denn, das Wunder ändert alles, → unten.)
 - Phae erscheint ein letztes Mal (→ „Phaes letztes Angebot").
@@ -201,30 +197,29 @@ Helden.
 ## Phaes letztes Angebot: das vollkommene Ende
 
 Sobald die Kuppel gefallen ist und die Helden in der stillen Festhalle
-stehen (oder draußen zwischen den gläsernen Gestalten auf dem Markt),
+stehen (oder draußen zwischen den kohlschwarzen Gestalten auf dem Markt),
 erscheint Phae zum letzten Mal. **Diesmal fragt es von selbst**, auch
 wenn die Gruppe nie nach dem Wunder gefragt hat, und auch, wenn sie
 Phae in Kapitel 4b angegriffen hat.
 
 **Ist das Wunder noch da:**
 
-> Zwischen den Scherben auf dem Boden der Festhalle bleibt ein Funke
+> Zwischen den Resten seines Panzers auf dem Boden der Festhalle bleibt ein Funke
 > liegen und wächst. Phae sitzt da, wo Vorgazhul gestanden hat, und
 > sieht sich um, als sähe es die Halle zum ersten Mal. „Jetzt sehe ich
-> alles hier drin", sagt es leise. „Er ist fort. Der Spiegel hält
-> nichts mehr." Es sieht euch an. „Ihr habt es noch. Das eine. Durch
+> alles hier drin", sagt es leise. „Er ist fort. Die Dunkelheit hält nichts mehr." Es sieht euch an. „Ihr habt es noch. Das eine. Durch
 > den ganzen Weg getragen, ohne zu wissen, wofür. Also frage ich zum
 > letzten Mal, und diesmal könnt ihr euch **alles** wünschen, was in
 > dieser Stadt ist: Was soll geschehen?"
 
 Wünschen sie, **dass die Toten von Thalendor zurückkommen** (in
 welchen Worten auch immer: „alle zurück", „mach es ungeschehen",
-„die Gespiegelten sollen leben"), geschieht das **vollkommene Ende**:
+„die Erloschenen sollen leben"), geschieht das **vollkommene Ende**:
 
 > Phae steht auf. Zum ersten Mal, seit ihr es kennt, ist es nicht
 > klein. Die Funken steigen aus seinem Fell wie Asche aus einem
 > Feuer, nur nach oben, und jede einzelne sucht sich ein Gesicht.
-> Das Glas wird warm. Dann wird es Haut. Auf dem Markt hustet jemand.
+> Die schwarze Kruste wird warm. Dann wird sie Haut. Auf dem Markt hustet jemand.
 > In der Lindenallee fängt ein Kind an zu weinen, dann zu lachen, weil
 > es sein Holzpferd wiederfindet. Hinter euch, in der Halle, räuspert
 > sich der Hauptmann der Stadtwache und fragt, warum zum Henker alle
@@ -234,9 +229,9 @@ welchen Worten auch immer: „alle zurück", „mach es ungeschehen",
 > gewusst." Dann ist nur noch Sternenstaub da, und darin, für einen
 > Moment, die Umrisse einer Frau mit einem Schwert.
 
-**Was zurückkommt:** Alle, die der Spiegel genommen hat. Die Toten
-des Weltenspiegels, die Gespiegelten in den Straßen, die Opfer der
-Glasdiener, die Gäste im Festsaal, Mira, Baldric, die Kultisten
+**Was zurückkommt:** Alle, die die Dunkelheit genommen hat. Die Toten
+der Weltenfinsternis, die Erloschenen in den Straßen, die Opfer der
+Schattendiener, die Gäste im Festsaal, Mira, Baldric, die Kultisten
 **nicht** (sie haben sich selbst geopfert; Phae: „Die haben sich ihm
 gegeben. Die hat er nicht genommen."), und auch **die Helden, die im
 Endkampf gefallen sind**, denn sie sind in Thalendor gestorben.
@@ -254,6 +249,6 @@ später „Hätten wir …?", antwortet Phae ehrlich: „Ja."
 trotzdem, aber als Abschied. Es sagt: „Es war eines. Ihr habt es
 gebraucht, und ich glaube, es war richtig", gibt sein
 Abschiedsgeschenk (→ `Belohnungen/Uebersicht.md`, „Phaes Abschied")
-und verschwindet. Die Gespiegelten bleiben Glas. Das Ende heißt dann
+und verschwindet. Die Erloschenen bleiben schwarz und kalt. Das Ende heißt dann
 **„Sieg"**: ehrlich verdient, nur nicht vollkommen. Fragt die Gruppe,
 ob das Wunder hier die Stadt hätte retten können, lügt Phae nicht.

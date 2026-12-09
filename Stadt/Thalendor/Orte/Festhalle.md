@@ -31,8 +31,7 @@ Nebenausgang** (Reihenfolge 2 → 3 → 4) – fühlbarer Countdown. Das
 er will, dass man vor aller Augen flieht und von ihm erzählt. Für die
 Flucht der Helden heißt das: Raus kommen sie immer, mit dem Strom der
 Gäste durch die Halle auf den Markt, es geht nur um Zeit
-(→ `Story/Erzaehler/04-Die-Flucht.md`). Ein versiegelter Weg ist
-Spiegelglas und lässt sich zerschlagen, aber das zählt als Treffer auf
+(→ `Story/Erzaehler/04-Die-Flucht.md`). Ein versiegelter Weg ist harte Dunkelheit und lässt sich zerschlagen, aber das zählt als Treffer auf
 ihn (+1 Aufladung). Evakuierungs-Regeln →
 `Story/Erzaehler/02b-Evakuierung.md`.
 

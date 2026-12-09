@@ -45,12 +45,12 @@ Menschen beisammen sind.
 → `Orte/Marktplatz.md`
 → `Orte/Gasthaus-Zur-Sichel.md`
 
-## Thalendor unter dem Spiegel (ab Akt 2)
+## Thalendor unter der Dunkelheit (ab Akt 2)
 
-Sobald Vorgazhul angekommen ist (Weltenspiegel, → Kapitel 2), liegt
-die Stadt unter der **Spiegelkuppel**: flirrendes, verkehrtes Licht;
+Sobald Vorgazhul angekommen ist (Weltenfinsternis, → Kapitel 2), liegt
+die Stadt unter der **Kuppel der Dunkelheit**, in der kein Licht brennt;
 niemand kommt hinein oder heraus (außer mit dem Mantel der Gezeiten).
-In den Straßen stehen „Gespiegelte" – reglose Glasstatuen aller, die
+In den Straßen stehen „Erloschene" – reglose, kohlschwarze Gestalten aller, die
 im Umkreis von 1 km waren. Wer evakuiert wurde, lebt in einem Lager
 vor der Kuppel. Die Kuppel **wächst** um ein Dorf pro Woche – die
 Sanduhr der Kampagne.

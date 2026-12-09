@@ -2,9 +2,9 @@
 
 ## Mehrfachangriff
 
-Zwei Hiebe mit der **Spiegelglas-Klinge**.
+Zwei Hiebe mit der **Obsidianklinge**.
 
-## Spiegelglas-Klinge (Angriff)
+## Obsidianklinge (Angriff)
 
 Nahkampf +11, Reichweite 3 m, ein Ziel: 17 (2W10+6) Hiebschaden plus
 14 (4W6) psychischer Schaden (das Ziel sieht sich selbst in der Klinge
@@ -18,17 +18,17 @@ Markern). Gegen dieses Ziel hat er **Vorteil** auf Angriffe, und er
 folgt ihm durch den ganzen Saal. Stirbt das Ziel oder verlässt es die
 Halle, wählt er zu Beginn seines nächsten Zuges ein neues.
 
-## Scherbenstoß (Nachladen 5–6)
+## Splitterstoß (Nachladen 5–6)
 
 Er rammt die Klinge in den Boden. Eine **12 m lange, 1,5 m breite
-Linie** aus Glasscherben schießt aus den Dielen: GES DC 18 oder 45
+Linie** aus Obsidiansplittern schießt aus den Dielen: GES DC 18 oder 45
 (10W8) Stichschaden, halber Schaden bei Erfolg. Gäste in der Linie
 sterben ohne Wurf (zählen zum Toten-Wurf, → Kapitel 2b).
 
-## Spiegelhieb (Reaktion, 1× pro Runde)
+## Schattenhieb (Reaktion, 1× pro Runde)
 
 Wirkt ein Held in 3 m einen Zauber, schlägt der Glutherold sofort
-einmal mit der Spiegelglas-Klinge zu, bevor der Zauber wirkt.
+einmal mit der Obsidianklinge zu, bevor der Zauber wirkt.
 
 ## Glutsprung (Bonusaktion, Nachladen 5–6)
 

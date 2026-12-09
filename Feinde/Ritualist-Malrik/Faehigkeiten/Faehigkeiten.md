@@ -24,13 +24,13 @@ Nahkampf-Zauberangriff +6, 1,5 m: 12 (2W8+3) nekrotischer Schaden,
 und das Ziel kann bis zum Beginn von Malriks nächstem Zug keine TP
 zurückgewinnen.
 
-## Predigt des Spiegels (1/Kampf)
+## Predigt der Dunkelheit (1/Kampf)
 
-Malrik ruft die „Wahrheit des Spiegels" aus: Jeder Feind in 9 m, der
+Malrik ruft die „Wahrheit der Dunkelheit" aus: Jeder Feind in 9 m, der
 ihn hört, WEI DC 14 oder 11 (2W10) psychischer Schaden und Nachteil
 auf den nächsten Rettungswurf (die eigenen Zweifel flüstern mit).
 
-## Das Ritual der Spiegelung (Timer + Opfer-Sequenz)
+## Das Ritual der Finsternis (Timer + Opfer-Sequenz)
 
 Nur über dem Leylinien-Knoten (Festsaal der Festhalle, offen auf der
 Party). Erfordert den **schwarzen Kristall** und die Stimmen der

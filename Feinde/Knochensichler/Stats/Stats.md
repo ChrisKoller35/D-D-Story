@@ -1,7 +1,7 @@
 # Der Knochensichler – Statistiken
 
 Vorgazhuls erstes „Kind". Er tritt bei **4 Aufladungen** des
-Spiegelschilds aus der dunklen Aura des Dämons
+Schattenschilds aus der dunklen Aura des Dämons
 (→ `Feinde/Daemon-Vorgazhul/Faehigkeiten/Faehigkeiten.md`, Regel 4;
 → `Story/Erzaehler/02-Ritual-und-Daemon.md`). Ein gekrümmtes,
 vierbeiniges Wesen aus verwachsenen Knochen, als wären die Gebeine
@@ -35,11 +35,11 @@ fair sein.
 | Sinne | Dunkelsicht 18 m |
 | HG | 11 (7.200 XP) |
 
-**Kein Spiegel:** Treffer auf den Knochensichler werden **nicht**
+**Keine Reflexion:** Treffer auf den Knochensichler werden **nicht**
 reflektiert und geben **keine Aufladung**. Er ist der Gegner, auf den
 man hauen darf.
 
 **Gebunden an Vorgazhul:** Verlässt Vorgazhul die Halle oder kommt der
-Weltenspiegel, zerfällt der Knochensichler sofort zu Staub.
+Weltenfinsternis, zerfällt der Knochensichler sofort zu Staub.
 
 Fähigkeiten → `../Faehigkeiten/Faehigkeiten.md`

@@ -16,7 +16,7 @@ der Kuppel:
 > Zwischen den Funken eures Feuers bleibt einer stehen. Er fällt nicht,
 > er verlischt nicht – er wächst. Ein Wesen aus Sternenlicht und
 > Fuchsschatten sitzt plötzlich am Feuer, als hätte es immer dort
-> gesessen. „Ihr seid dem Spiegel entkommen", sagt es. „Das schaffen
+> gesessen. „Ihr seid der Dunkelheit entkommen", sagt es. „Das schaffen
 > nicht viele. Einmal, vor sehr, sehr langer Zeit, hat man ihn
 > aufgehalten – und aufgeschrieben, wie."
 
@@ -61,16 +61,13 @@ endet. Das ist der Kern:
    die Gruppe zu viel auf einmal („Heil uns alle UND hol ihn zurück"),
    bittet Phae freundlich, sich zu entscheiden.
 3. **Was in der Kuppel ist, ist für Phae unerreichbar**, solange
-   Vorgazhul dort ist: die Toten der Stadt, die Gespiegelten, die
-   Kuppel selbst, der Dämon. Phae erklärt das in eigenen Worten: „Dort
-   drin sehe ich nur mich selbst. Der Spiegel hält alles, was in ihm
-   steht, und ich kann nichts holen, was er hält." Erst nach dem Sieg
+   Vorgazhul dort ist: die Toten der Stadt, die Erloschenen, die
+   Kuppel selbst, der Dämon. Phae erklärt das in eigenen Worten: „Dort drin sehe ich nichts, nur Schwarz. Die Dunkelheit hält alles, was in ihr steht, und ich kann nichts holen, was sie hält." Erst nach dem Sieg
    (Gelegenheit 3) fällt diese Grenze.
 4. **Helden sind die Ausnahme.** Einen gestorbenen Helden kann Phae
    immer zurückholen, auch wenn sein Körper in der Kuppel liegt:
    „Euch habe ich gesehen, als ihr durch das Tor gegangen seid. Wen ich
-   gesehen habe, den finde ich überall. Die anderen hat der Spiegel
-   zuerst gesehen." Der Held kehrt mit **vollen TP**, allem, was er
+   gesehen habe, den finde ich überall. Die anderen hat die Dunkelheit zuerst gesehen." Der Held kehrt mit **vollen TP**, allem, was er
    bei seinem Tod trug, und ohne Erschöpfung zurück (das ist ein
    Wunder, kein Trostpflaster). Der Körper in der Stadt ist einfach
    fort.
@@ -99,7 +96,7 @@ Fragt am Ende jemand „Hätten wir damit …?", antwortet Phae ehrlich.
 | Wunsch | Antwort |
 |---|---|
 | Einen toten Helden zurück | **Ja**, an jeder der drei Stellen (Regel 4). |
-| Die Toten von Thalendor, die Gespiegelten, Mira, Baldric … | **Nein** bei 1 und 2 (Regel 3). **Ja** bei 3: alle auf einmal (→ Kapitel 7). |
+| Die Toten von Thalendor, die Erloschenen, Mira, Baldric … | **Nein** bei 1 und 2 (Regel 3). **Ja** bei 3: alle auf einmal (→ Kapitel 7). |
 | „Heil uns alle vollständig" | **Ja**: alle TP, alle Zauberplätze, alle Zustände, Flüche und Stufen Erschöpfung der ganzen Gruppe, auf einmal. |
 | Eine Antwort auf eine Frage | **Ja**, vollständig und klar (die einzige gerade Antwort, die Phae je gibt). Zum Beispiel: „Wie besiegen wir ihn?" |
 | Einen verlorenen oder zerstörten Gegenstand zurück (auch eine der vier Reliquien) | **Ja.** |
@@ -120,8 +117,7 @@ Das Wunder kommt hier **nur ins Spiel, wenn die Helden danach fragen**:
 > Phae sieht lange ins Feuer. „Ich könnte euch ein Wunder geben", sagt
 > es schließlich. „Eines. Kein großes Wort, ich meine es genau so: Eine
 > Sache, die sonst nicht geschehen würde, geschieht. Ihr dürft sagen,
-> welche. Aber hört zuerst, was nicht geht: Alles, was in der Stadt
-> ist, ist in seinem Spiegel. Die Leute dort kann ich nicht holen,
+> welche. Aber hört zuerst, was nicht geht: Alles, was in der Stadt ist, ist in seiner Dunkelheit. Die Leute dort kann ich nicht holen,
 > solange er dort sitzt. Und wenn ihr es nehmt, ist es fort. Für immer.
 > Also", es legt den Kopf schief, „wünscht euch etwas. Oder wünscht
 > euch nichts und tragt es weiter. Beides ist erlaubt."
@@ -134,7 +130,7 @@ möglich gewesen wäre.
 ### Ist ein Held gestorben
 
 **Ist ein Held gestorben** (beim Ritual, auf der Flucht, im
-Weltenspiegel, weil er zu lange geblieben ist), gilt für den Spieler
+Weltenfinsternis, weil er zu lange geblieben ist), gilt für den Spieler
 zunächst: **Er ist tot und raus.** Spiel das ehrlich. Keine
 Andeutung, kein Zwinkern. Lass die Gruppe am Feuer trauern, lass den
 Spieler eine Weile zusehen. Phae gibt der Gruppe **einen einzigen
@@ -228,7 +224,7 @@ Antwort: „Keiner. Das ist das Unheimliche daran, ich weiß."
 
 „Hol die Leute zurück!", „Mach die Stadt wieder heil!", „Kämpf mit
 uns!" Phae kann das jetzt nicht und sagt das ehrlich (Regel 3): „Die
-Stadt steht in seinem Spiegel. Ich kann nichts holen, was er hält."
+Stadt steht in seiner Dunkelheit. Ich kann nichts holen, was er hält."
 Es sagt **nicht**, dass sich das nach dem Sieg ändert; das sollen sie
 erleben, nicht wissen. Es verweist jedes Mal zurück nach Baldir.
 

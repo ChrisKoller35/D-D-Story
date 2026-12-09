@@ -1,6 +1,6 @@
-# Kultisten des Spiegels – Statistiken
+# Kultisten der Dunkelheit – Statistiken
 
-Malriks Anhänger: Verzweifelte, denen der „Spiegel" Gerechtigkeit
+Malriks Anhänger: Verzweifelte, denen die „Dunkelheit" Gerechtigkeit
 versprach. Graue Umhänge mit tiefen Kapuzen (keine Masken), unter dem
 Umhang eine Sichel aus Silber. Fünf von ihnen
 (angeführt von Bruder Edrik) stahlen sechs Wochen vor dem Fest die

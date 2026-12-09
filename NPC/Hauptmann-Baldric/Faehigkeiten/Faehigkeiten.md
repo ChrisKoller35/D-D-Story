@@ -17,6 +17,6 @@ verschaffen, wenn er sie begleitet oder empfiehlt.
 
 Baldric flieht nicht, solange noch Gäste in Gefahr sind. Wenn du den
 emotionalen Preis des ersten Durchlaufs willst: Er stellt sich
-zwischen Vorgazhul und ein Kind – und wird „gespiegelt". Im zweiten
+zwischen Vorgazhul und ein Kind – und sein eigener Hieb kommt auf ihn zurück. Im zweiten
 Durchlauf können die Helden genau das verhindern (starker
 Vorwissen-Moment!).

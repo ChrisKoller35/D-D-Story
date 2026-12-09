@@ -4,16 +4,16 @@ Vorgazhul hat **zwei Zustände**, die sich komplett unterscheiden:
 
 | | Frisch beschworen (Akt 2) | Angekommen (Akt 7) |
 |---|---|---|
-| Schutz | **Spiegelschild** (10 Aufladungen, Reflexion) | kein Schild mehr – dafür **Spiegelkern** |
+| Schutz | **Schattenschild** (10 Aufladungen, Reflexion) | kein Schild mehr – dafür **Schattenkern** |
 | Greift an? | **Nein. Niemals.** | **Ja**, mit voller Wucht |
 | Verwundbar? | nein (TP ∞) | ja, aber bis zum Siegel-Ritual unsterblich |
 
 ---
 
-## Teil 1: Frisch beschworen – der Spiegelschild (Akt 2)
+## Teil 1: Frisch beschworen – der Schattenschild (Akt 2)
 
 Direkt nach der Beschwörung ist Vorgazhul **noch nicht ganz in der
-Welt angekommen**. Er ist ein Spiegelbild, das durch den Riss schaut.
+Welt angekommen**. Er ist ein Schatten, der durch den Riss fällt.
 Deshalb gilt:
 
 **Er kann nicht angreifen.** Keine Angriffe, keine Schadenszauber,
@@ -43,35 +43,32 @@ Quelle):
 Vorgazhul bannen, verbannen, bezaubern, festhalten, lähmen oder
 vertreiben sollen (z. B. *Verbannung*, *Magie bannen*, *Person
 festhalten*, *Schutz vor Gut und Böse* als Angriff), werden ebenfalls
-gespiegelt: Der Effekt trifft den Wirker (Rettungswurf gegen seinen
+reflektiert: Der Effekt trifft den Wirker (Rettungswurf gegen seinen
 eigenen SG), **+1 Aufladung**, W10-Tabelle. *Verbannung* schickt den
-Wirker für 1 Minute in eine Welt aus Spiegeln, in der er nur sich
-selbst sieht – tausendfach.
+Wirker für 1 Minute in eine Welt aus Dunkelheit, in der er nur seine eigene Stimme hört – tausendfach.
 Nicht-feindliche Dinge (reden, beobachten, *Magie entdecken*, ihn
 umgehen, Türen verbarrikadieren) lösen nichts aus.
 
-**Regel 2 – Zauber auf andere (Heilen und Stärken):** Der Spiegel
-sieht alles, was im Saal gegeben wird, und gibt es zurück.
+**Regel 2 – Zauber auf andere (Heilen und Stärken):** Der Schattenschild sieht alles, was im Saal gegeben wird, und gibt es zurück.
 
 - **Zauber auf sich selbst** (sich selbst heilen, *Schild*, *Zweite
   Haut* …) funktionieren **ganz normal**.
 - **Heilzauber auf einen Verbündeten:** Der Verbündete bekommt nur die
   **Hälfte** der Heilung. Der Heiler würfelt **1W4** und erleidet den
   **gewürfelten Heilwert mal W4** als psychischen Schaden (die Hälfte,
-  die „fehlt", holt sich der Spiegel aus ihm). Keine Aufladung, kein
+  die „fehlt", holt sich der Schatten aus ihm). Keine Aufladung, kein
   W10. *(Im Saal heilt man am besten nur sich selbst – oder gar nicht,
   sondern geht.)*
 - **Stärkungszauber auf einen Verbündeten** (*Segnen*, *Hast*,
   *Heldenmut* …): Der Zauber wirkt normal – aber **Vorgazhul hat
-  denselben Effekt auch**, solange der Held ihn aufrechterhält. Sein
-  Spiegelbild leuchtet mit demselben Segen. Keine Aufladung.
+  denselben Effekt auch**, solange der Held ihn aufrechterhält. Seine Aura leuchtet mit demselben Segen. Keine Aufladung.
 - **Zauber auf Vorgazhul** (Schaden oder feindliche Effekte): Regel 1
-  und 1b, gespiegelt mal W4.
+  und 1b, reflektiert mal W4.
 
 Beleidigungen prallen in Akt 2 ab: Er lächelt nur. Der alte
 Beleidigungs-Schaden ist gestrichen.
 
-**Regel 3 – Hunger des Spiegels:** Er zieht die Angst der Zeugen ein.
+**Regel 3 – Hunger der Dunkelheit:** Er zieht die Angst der Zeugen ein.
 Solange noch **Menschen im Festsaal** sind, erhält der Schild **+1
 Aufladung pro Runde** von selbst, zusätzlich zu den Treffern; dreh den
 Marker sichtbar „von selbst" um. Ist der **Saal leer**, wird er ruhig
@@ -80,42 +77,42 @@ in unter 10 Runden leer sein, danach hat die Stadt bis zu 10 Stunden
 minus die bisherigen Aufladungen. *(Das ist die Evakuierungs-Uhr für
 Kapitel 2/3.)*
 
-**Regel 4 – Spiegelbrut (bei 4 und 8 Aufladungen):** Vorgazhul
+**Regel 4 – Schattenbrut (bei 4 und 8 Aufladungen):** Vorgazhul
 greift selbst nie an, aber seine Aura schon. Sobald der Schild die
 **4. Aufladung** erhält, greift er in den dunklen Schimmer um sich und
 zieht den **Knochensichler** heraus (→ `Feinde/Knochensichler/`):
 „Ich tue euch nichts. Aber meine Kinder sind nicht so geduldig." Bei
 der **8. Aufladung** folgt der **Glutherold** (→ `Feinde/Glutherold/`).
 Beide erscheinen in 3 m um Vorgazhul und handeln direkt nach ihm.
-Treffer auf die beiden werden **nicht** gespiegelt und geben **keine
+Treffer auf die beiden werden **nicht** reflektiert und geben **keine
 Aufladung**: Sie sind die Gegner, auf die man hauen darf. Der
 Knochensichler geht immer auf den am schlimmsten verwundeten Helden
 los und bleibt im Saal, der Glutherold jagt den Helden, der Vorgazhul
 zuletzt getroffen hat.
-Verlässt Vorgazhul die Halle oder kommt der Weltenspiegel, zerfallen
+Verlässt Vorgazhul die Halle oder kommt die Weltenfinsternis, zerfallen
 beide. Egal ob durch Treffer oder Hunger: Wer nach 4 Runden noch im
 Saal ist, bekommt das erste Kind, nach 8 Runden das zweite.
 
-**Regel 5 – 10 Aufladungen: Ankunft.** Ultimative **„Weltenspiegel"**
+**Regel 5 – 10 Aufladungen: Ankunft.** Ultimative **„Weltenfinsternis"**
 → `../Ultimative-Faehigkeiten/Ultimative-Faehigkeiten.md`. Alles im
 Umkreis von 1 km stirbt – und Vorgazhul ist **ganz in der Welt
-angekommen**. Der Spiegelschild ist damit verbraucht und kehrt nie
+angekommen**. Der Schattenschild ist damit verbraucht und kehrt nie
 wieder zurück. Ab jetzt gilt Teil 2.
 
 ### W10-Tabelle „Ultra-Schlimm" (bei jedem reflektierten Treffer)
 
 | W10 | Ereignis |
 |---|---|
-| 1 | **Glasriss im Boden:** 3 m breiter Spalt unter einem zufälligen Helden – GES-Rettung DC 14 oder 2W10 Sturzschaden und liegend im Spalt |
-| 2 | **Gespiegelte Seele:** Ein zufälliger Fest-NPC in Sichtweite verwandelt sich in reglos stehendes Spiegelglas (tot; nur, wenn noch NPCs da sind – sonst Neuwurf) |
+| 1 | **Riss im Boden:** 3 m breiter Spalt unter einem zufälligen Helden – GES-Rettung DC 14 oder 2W10 Sturzschaden und liegend im Spalt |
+| 2 | **Erloschene Seele:** Ein zufälliger Fest-NPC in Sichtweite erlischt und steht reglos da, kohlschwarz (tot; nur, wenn noch NPCs da sind – sonst Neuwurf) |
 | 3 | **Verkehrte Schwerkraft:** Alle Helden fallen 1 Runde zur Decke (2W6 Wucht) und wieder zurück (2W6 Wucht), GES DC 13 halbiert jeweils |
 | 4 | **Gestohlene Jahre:** Der Angreifer altert sichtbar um 10 Jahre (kosmetisch + 1 Stufe Erschöpfung) |
 | 5 | **Zerspringende Waffe:** Die benutzte Waffe/der Fokus zerbricht (magische Gegenstände: stattdessen 1 Runde unbrauchbar) |
-| 6 | **Spiegeltausch:** Der Angreifer wird mit dem am weitesten entfernten Helden teleportiert (Positionen getauscht) |
-| 7 | **Schwarzes Glas:** Magische Dunkelheit 6 m um den Angreifer, 1 Runde; darin flüstert die eigene Stimme Vorwürfe (WEI DC 14 oder verängstigt 1 Runde) |
+| 6 | **Schattentausch:** Der Angreifer wird mit dem am weitesten entfernten Helden teleportiert (Positionen getauscht) |
+| 7 | **Lebende Dunkelheit:** Magische Dunkelheit 6 m um den Angreifer, 1 Runde; darin flüstert die eigene Stimme Vorwürfe (WEI DC 14 oder verängstigt 1 Runde) |
 | 8 | **Zeitsplitter:** Die Zeit springt um den Angreifer herum – er verliert seinen nächsten Zug, und der Schild erhält **+1 zusätzliche Aufladung** |
 | 9 | **Einsturz:** Ein Teil der Decke/Tribüne stürzt: 3-m-Bereich, 4W6 Wucht, GES DC 14 halbiert |
-| 10 | **Seelenriss:** Der Angreifer verliert 10 maximale TP bis zur nächsten langen Rast und sieht 1 Runde sein eigenes totes Spiegelbild (keine Aktion vor Schreck) |
+| 10 | **Seelenriss:** Der Angreifer verliert 10 maximale TP bis zur nächsten langen Rast und sieht 1 Runde sich selbst tot im Schatten liegen (keine Aktion vor Schreck) |
 
 **Und die Menge** sieht jedes Ereignis: Je mehr angegriffen wird,
 desto lauter wird der Saal, und jede Runde Kampf ist eine Runde, in
@@ -128,12 +125,10 @@ der niemand evakuiert (→ `Story/Erzaehler/02b-Evakuierung.md`).
   lasse deine Freunde gehen.") – jeder Schlag ist eine Aufladung, und
   „gehen lassen" kostet ihn nichts, weil er sowieso niemanden
   festhält. Wahr, aber verdreht.
-- **Versiegeln:** Pro Runde verwandelt er einen Nebenausgang der
-  Festhalle in Spiegelglas (Dienstbotentür, Westfenster, Kellertreppe,
+- **Versiegeln:** Pro Runde füllt er einen Nebenausgang der Festhalle mit harter Dunkelheit (Dienstbotentür, Westfenster, Kellertreppe,
   → `Stadt/Thalendor/Orte/Festhalle.md`) – nie das **große Portal**:
   Den Hauptweg auf den Markt lässt er immer offen. Ein
-  versiegelter Ausgang lässt sich zerschlagen – aber das Glas ist ein
-  Teil von ihm: **Zerschlagen zählt als Treffer** (Regel 1).
+  versiegelter Ausgang lässt sich zerschlagen – aber die Dunkelheit ist ein Teil von ihm: **Zerschlagen zählt als Treffer** (Regel 1).
 - **Schweben:** 9 m schwebend, nie weiter als 150 m vom Ritualort.
 
 ### Gegenmittel?
@@ -149,26 +144,24 @@ Gegner, er greift nicht an) – sie muss nur rechtzeitig passieren
 
 ## Teil 2: Angekommen (Akt 7 – Finale)
 
-Der Spiegelschild ist weg. Reflexion, Aufladungen, Ultra-Schlimm-
-Tabelle, Heil-Strafe und Spiegelbrut **gelten nicht mehr**. Dafür kann
+Der Schattenschild ist weg. Reflexion, Aufladungen, Ultra-Schlimm-
+Tabelle, Heil-Strafe und Schattenbrut **gelten nicht mehr**. Dafür kann
 er jetzt angreifen – und das tut er.
 
-### Spiegelkern (Kernmechanik des Finales)
+### Schattenkern (Kernmechanik des Finales)
 
-Solange sein Spiegelkern intakt ist, kann Vorgazhul nicht endgültig
+Solange sein Schattenkern intakt ist, kann Vorgazhul nicht endgültig
 sterben:
 
 - **Regeneration:** Zu Beginn jedes seiner Züge erhält er **15 TP**
   zurück. Ein Treffer mit der **Klinge der Stille** unterdrückt die
   Regeneration bei seinem nächsten Zug.
-- **Zerspringen und Zusammensetzen:** Fällt er auf 0 TP, zerspringt
-  er in tausend Scherben – und setzt sich am Ende der nächsten Runde
-  an einer reflektierenden Fläche in der Festhalle mit **95 TP**
+- **Zerfallen und Zusammensetzen:** Fällt er auf 0 TP, zerfällt er zu Finsternis – und setzt sich am Ende der nächsten Runde im nächsten Schatten der Festhalle mit **95 TP**
   wieder zusammen. Das passiert jedes Mal wieder.
-- **Brechen:** Erst das **Siegel des Spiegelbrechers** (3-Aktionen-
-  Ritual) zerbricht den Spiegelkern → Phase 2 „Der Gebrochene Spiegel"
+- **Brechen:** Erst das **Siegel des Schattenbrechers** (3-Aktionen-
+  Ritual) zerbricht den Schattenkern → Phase 2 „Der Gebrochene Schatten"
   (keine Regeneration, kein Zusammensetzen mehr, er kann sterben).
-  → `Belohnungen/Seltene/Siegel-des-Spiegelbrechers/Effekte/`
+  → `Belohnungen/Seltene/Siegel-des-Schattenbrechers/Effekte/`
 
 **Beleidigungen im Finale:** Im Festsaal hat er sie weggelächelt,
 jetzt verliert er die Fassung: Er muss seinen nächsten Zug gegen den Beleidiger richten
@@ -177,35 +170,30 @@ man ihn vom Siegelträger weglocken!
 
 ### Aktionen (beide Phasen des Finales)
 
-- **Mehrfachangriff:** Zwei Spiegelgriffe, oder ein Spiegelgriff und
+- **Mehrfachangriff:** Zwei Schattengriffe, oder ein Schattengriff und
   *Dein schlechtestes Ich*.
-- **Spiegelgriff:** Nahkampf +12, Reichweite 3 m, ein Ziel. Treffer:
+- **Schattengriff:** Nahkampf +12, Reichweite 3 m, ein Ziel. Treffer:
   14 (2W6+7) Wucht + 7 (2W6) psychisch, und das Ziel ist gepackt
   (Entkommen DC 17).
 - **Dein schlechtestes Ich:** Ein Ziel in 18 m, WEI DC 16 oder es
   greift in seiner nächsten Runde den nächststehenden Verbündeten an
   (sieht ihn als Vorgazhul).
-- **Spiegelgefängnis (Aufladung 5–6):** Ein Ziel in 18 m, CHA DC 17,
-  sonst wird es in eine Spiegelfläche im Raum gesogen: Es ist
+- **Schattenkerker (Aufladung 5–6):** Ein Ziel in 18 m, CHA DC 17,
+  sonst wird es in den nächsten Schatten im Raum gesogen: Es ist
   verschwunden, kann nichts tun und erleidet zu Beginn jedes seiner
   Züge 10 (3W6) psychischen Schaden. Am Ende jedes Zuges neuer
-  Rettungswurf. Ein Verbündeter kann den Spiegel zerschlagen (RK 10,
-  15 TP) → das Ziel fällt frei, liegend.
-- **Scherbenregen (Aufladung 5–6):** 9-m-Kegel, GES DC 17, 28 (8W6)
-  Stich, halbiert bei Erfolg.
+  Rettungswurf. Ein Verbündeter kann den Schatten aufreißen (RK 10, 15 TP) → das Ziel fällt frei, liegend.
+- **Schattenklingen (Aufladung 5–6):** 9-m-Kegel, GES DC 17, 28 (8W6) nekrotisch, halbiert bei Erfolg.
 
 ### Bonusaktionen
 
-- **Splittersprung:** Teleport 9 m zu einer reflektierenden Oberfläche
-  in Sichtweite. *(Haben die Helden vorher Spiegel verhängt oder
-  zerschlagen, hat er weniger Ziele!)*
-- **Glasdiener erwecken (1× pro Kampf):** Die gläsernen Gespiegelten
-  (die Menschen, die beim Weltenspiegel starben) erwachen:
-  **1 Glasdiener pro 100 Toten in Thalendor, mindestens 1,
+- **Schattensprung:** Teleport 9 m in einen Bereich aus Dunkelheit oder Dämmerlicht in Sichtweite. *(Haben die Helden vorher den Saal ausgeleuchtet, hat er weniger Ziele!)*
+- **Schattendiener erwecken (1× pro Kampf):** Die Erloschenen
+  (die Menschen, die bei der Weltenfinsternis starben) erwachen:
+  **1 Schattendiener pro 100 Toten in Thalendor, mindestens 1,
   höchstens 6.** Je mehr Menschen die Helden in Akt 2/3 gerettet
   haben, desto weniger Diener! Werte: RK 13, TP 15, Bewegung 9 m,
-  Schlag +6, 8 (1W10+3) Hieb. Beim Tod zerspringen sie: 3 m,
-  GES DC 12 oder 3 (1W6) Stich. Sie tragen die Gesichter von
+  Schlag +6, 8 (1W10+3) Hieb. Beim Tod zerfallen sie zu eisiger Asche: 3 m, KON DC 12 oder 3 (1W6) Kälte. Sie tragen die Gesichter von
   Menschen, die die Helden kannten (Baldric? Alma? Das Kind mit dem
   Mira mit dem Holzpferd?).
 
@@ -214,13 +202,13 @@ man ihn vom Siegelträger weglocken!
 - **Echo der Tat:** Wenn ihn eine Kreatur in 3 m mit einem
   Nahkampfangriff trifft, wiederholt er denselben Angriff gegen diese
   Kreatur (gleicher Angriffswurf-Bonus wie der Angreifer, halber
-  Schaden). Der letzte Rest seiner alten Spiegelmacht. **Nicht bei
-  der Klinge der Stille** – der Spiegel hört sie nicht.
+  Schaden). Der letzte Rest seiner alten Reflexion. **Nicht bei
+  der Klinge der Stille** – die Dunkelheit hört sie nicht.
 
 ### Legendäre Aktionen (3 pro Runde, am Ende fremder Züge)
 
-- **Scherbe (1):** Wurfangriff +10, 18 m, 10 (3W6) Stich.
-- **Spiegelschritt (1):** Splittersprung ohne Bonusaktion.
+- **Schattenpfeil (1):** Fernkampf +10, 18 m, 10 (3W6) nekrotisch.
+- **Schattenschritt (1):** Schattensprung ohne Bonusaktion.
 - **Verhöhnen (2):** Ein Held, der ihn hören kann: WEI DC 16 oder
   Nachteil auf alle Würfe bis zum Ende seines nächsten Zuges
   (Vorgazhul beschreibt präzise die schlimmste Erinnerung des Helden –

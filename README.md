@@ -1,4 +1,4 @@
-# D&D Story-Projekt: Der Spiegeldämon
+# D&D Story-Projekt: Der Schattendämon
 
 Kampagnen-Projekt für Dungeons & Dragons. Synchronisiert über GitHub
 (https://github.com/ChrisKoller35/D-D-Story) zwischen mehreren PCs.

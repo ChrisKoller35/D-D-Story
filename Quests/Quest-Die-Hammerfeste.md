@@ -3,7 +3,7 @@
 **Questgeberin:** Archivarin Nerida (→ `NPC/Archivarin-Nerida/`),
 Gezeitenarchiv Baldir.
 
-**Vorgeschichte (kurz):** Vor 6 Wochen stahl der Spiegelkult die
+**Vorgeschichte (kurz):** Vor 6 Wochen stahl der Kult der Dunkelheit die
 **Vier Reliquien** aus dem Gewölbe der Vier unter dem Gezeitenturm,
 der Grabstätte der vier Kämpfer. Die Diebe ruderten nach Süden, die
 Turmwache jagte sie über Land, und am Bergtor der **Hammerfeste** im
@@ -12,7 +12,7 @@ der Salzklingen") ging hinterher – keiner kam zurück
 (→ `Story/Erzaehler/05-Baldir.md`).
 
 **Auftrag:** Holt die vier gestohlenen Gegenstände aus der Hammerfeste
-zurück. Nur mit ihnen hat man die Kraft, gegen den Spiegelherrn zu
+zurück. Nur mit ihnen hat man die Kraft, gegen den Schattenherrn zu
 bestehen. Schließt dafür den Dungeon vollständig ab (alle drei
 Runenschlüssel holen, den Wyrm vor der Tresortür besiegen, die
 Tresorkammer öffnen).
@@ -56,7 +56,7 @@ Siegels (→ `NPC/Archivarin-Nerida/Faehigkeiten/`, „Siegelkunde") und
 bittet die Helden, ihrer Schwester in Thalendor zu helfen – ein
 persönlicher Abschied, der das Finale emotional auflädt. Wichtig: Sie
 sagt auch den Satz von der Tafel noch einmal laut: **„Als sein
-Spiegel zerbrochen war, da war er nur noch ein Dämon – und Dämonen
+Schatten zerrissen war, da war er nur noch ein Dämon – und Dämonen
 kann man bezwingen."** Das bereitet die Spieler darauf vor, dass im
 Finale andere Regeln gelten als beim Fest (→ Kapitel 7).
 Schön, wenn die Helden die Reliquien vorher noch einmal ins Gewölbe

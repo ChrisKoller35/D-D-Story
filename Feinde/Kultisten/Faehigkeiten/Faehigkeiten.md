@@ -1,13 +1,12 @@
-# Kultisten des Spiegels – Fähigkeiten
+# Kultisten der Dunkelheit – Fähigkeiten
 
 ## Silbersichel (Angriff)
 
 Nahkampf +4: 6 (1W8+2) Hieb plus 3 (1W6) nekrotisch.
 
-## Scherbenwurf (Angriff)
+## Aschewurf (Angriff)
 
-Fernkampf +4, 9/18 m: 5 (1W6+2) Stich; bei Treffer glitzert ein
-Splitter in der Wunde – das nächste Ultra-Schlimm-Ereignis der
+Fernkampf +4, 9/18 m: 5 (1W6+2) nekrotisch; bei Treffer bleibt ein schwarzer Fleck in der Wunde – das nächste Ultra-Schlimm-Ereignis der
 W10-Tabelle (falls Vorgazhul anwesend ist) zielt bevorzugt auf
 dieses Opfer.
 
