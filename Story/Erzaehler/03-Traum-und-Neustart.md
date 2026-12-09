@@ -4,7 +4,7 @@
 
 ## Das Erwachen
 
-Sobald **alle Helden tot sind** (Weltenspiegel oder nacheinander
+Sobald **alle Helden tot sind** (Weltenfinsternis oder nacheinander
 gefallen), wählst du zuerst **still** die Person, die sich erinnert.
 
 ### Wer erinnert sich? (vor dem Vorlesen festlegen)
@@ -77,7 +77,7 @@ erinnernde Person und sagst ihr vor allen:
 > Linien im Boden, die zur Bühne liefen, an den grauen Pilger mit dem
 > schwarzen Kristall, wie er zerplatzte, wie sein Blut in der Luft
 > stehen blieb. An das Tor. An das Ding, das hindurchstieg und sich
-> „der Spiegel eurer Taten" nannte: Jeder Hieb gegen ihn traf den,
+> „der Schatten eurer Taten" nannte: Jeder Hieb gegen ihn traf den,
 > der ihn führte, und mit jedem Treffer glühte sein Schild heller –
 > bis es zehnmal glühte. Es hat nie eine Hand gegen euch erhoben. Es
 > hat nur gelächelt. Und es hat gesagt: „Ihr könnt mich nicht schlagen.
@@ -140,7 +140,7 @@ vor dem violetten Licht hält die Wache alles für Abenteurer-Hysterie.
 Jede erfüllte Vorhersage der Erinnernden (Mira mit dem Holzpferd, der
 Umzug in die Festhalle um 17 Uhr, die Gewinner der Festspiele)
 senkt den SG für den Rest des Tages um 2. Gelingt es: Das Ritual
-findet in einer leeren Stadt statt, der Weltenspiegel trifft
+findet in einer leeren Stadt statt, die Weltenfinsternis trifft
 niemanden. **Dann müssen auch die Helden fliehen** → Kapitel 4.
 
 **➖ Leichte Abweichungen**
@@ -173,7 +173,7 @@ Fest, nur den Ort**: Unter der Festhalle liegt der Leylinien-Knoten,
 an dem Vorgazhul einst gebannt wurde. Das Ritual passiert dann in
 einer leeren Halle –
 weniger Tote in der Halle (gut!), gleicher Dämon (schlecht). Achtung:
-Die **Stadt** ist damit noch nicht gerettet – der Weltenspiegel reicht
+Die **Stadt** ist damit noch nicht gerettet – die Weltenfinsternis reicht
 1 km weit. Die Stadt macht die Helden ggf. für die Panik
 verantwortlich – Drama für später.
 
@@ -231,9 +231,9 @@ die ganze Gruppe, und es wird nur Überlebenden angeboten.
 ### Szenario I · 🔀 Ganz anders: Sie reisen einfach ab, ohne jemanden zu warnen
 
 Hart, aber möglich. Die Helden überleben, die Stadt nicht: Der
-Weltenspiegel trifft alle 3.000 Menschen. Spiele Kapitel 4 normal,
+Weltenfinsternis trifft alle 3.000 Menschen. Spiele Kapitel 4 normal,
 aber lass es wirken: Flüchtlinge gibt es kaum, und im Finale
-erwachen sechs Glasdiener mit bekannten Gesichtern. Die einzige
+erwachen sechs Schattendiener mit bekannten Gesichtern. Die einzige
 Chance, das wiedergutzumachen, ist Phaes Wunder nach dem Sieg
 (→ Kapitel 4b, „Das Wunder"; Kapitel 7, „Phaes letztes Angebot"),
 und nur, wenn sie es bis dahin nicht ausgegeben haben.
@@ -245,7 +245,7 @@ Kapitel einfach – die Story funktioniert identisch weiter (Kapitel 4),
 und die Spieler haben sich die harte Lektion gespart. Fair ist fair.
 Der Preis: Sie haben **nur sich selbst gerettet**. Ohne Vorwissen
 und ohne den ganzen Festtag Zeit sterben die Leute von Thalendor im
-Weltenspiegel (bis auf die paar, die sie auf dem Weg hinaus
+Weltenfinsternis (bis auf die paar, die sie auf dem Weg hinaus
 mitgenommen haben). Das soll wehtun, aber es ist nicht endgültig:
 Phaes Wunder (→ Kapitel 4b) kann nach dem Sieg **alle Toten der
 Stadt zurückholen**, wenn die Gruppe es bis dahin nicht für etwas

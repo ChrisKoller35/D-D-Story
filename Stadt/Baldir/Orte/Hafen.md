@@ -6,9 +6,9 @@ Möwengeschrei. Morgens Fischmarkt (laut, glitschig, großartig).
 - **Hafenmeisterin Brenka**: Amtsstube am Kai; weiß, welche Schiffe
   wann fahren – und wer mit wem Ärger hat.
 - **Flüchtlingslager** am Nordkai: Ankommende aus Richtung Thalendor.
-  Hier können die Helden Berichte über die wachsende Spiegelkuppel
+  Hier können die Helden Berichte über die wachsende Kuppel der Dunkelheit
   hören (Stimmungs- und Dringlichkeits-Barometer; auch Startpunkt für
-  `Quests/Nebenquest-Die-Gespiegelte.md`).
+  `Quests/Nebenquest-Die-Erloschene.md`).
 - **Bootsverleih:** Ruderboot zur Bucht unter dem Grauhorn (schneller
   als die Küstenstraße; das Boot der Diebe liegt dort noch, halb
   versandet).

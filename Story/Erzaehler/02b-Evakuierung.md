@@ -26,7 +26,7 @@ keine Rolle.
 - **Oder etwas anderes:** kämpfen, Mira holen, Baldric vom Angriff
   abhalten, einen Kultisten knebeln …
 
-**Die Spiegelbrut (ab der 4. und 8. Aufladung):** Vorgazhuls
+**Die Schattenbrut (ab der 4. und 8. Aufladung):** Vorgazhuls
 „Kinder" (→ `Feinde/Knochensichler/`, `Feinde/Glutherold/`) stören
 die Marker nicht direkt, aber sie zwingen die Helden zu wählen: Der
 Knochensichler geht auf den am schlimmsten verwundeten Helden los und
@@ -52,9 +52,7 @@ die Augen zusammen. **So viele Menschen sterben in dieser Runde.**
 - Wird ein angebrochener Marker **gerettet** (Wurf DC 12), bringt der
   Held nur die Leute hinaus, die noch draufstehen.
 
-Sag jede Runde in einem Satz, wie es passiert (ein Glaskeil fährt
-durch die Tanzfläche, die Empore bricht, eine Reihe Gäste wird zu
-Glas). Bei vier Helden sterben so im Schnitt gut 40 Menschen pro
+Sag jede Runde in einem Satz, wie es passiert (ein Riss fährt durch die Tanzfläche, die Empore bricht, eine Reihe Gäste erlischt zu kohlschwarzen Gestalten). Bei vier Helden sterben so im Schnitt gut 40 Menschen pro
 Runde, also etwa alle ein bis zwei Runden ein Marker. Der Toten-Wurf
 endet, sobald der Saal leer ist.
 
@@ -69,7 +67,7 @@ Das ist die ganze Lektion.
 bewusstlos** war, lässt seine Ecke des Siegels dunkel: Die Gäste dort
 erstarren nicht und laufen von selbst hinaus, **1 Marker** ohne Wurf.
 
-**Was übrig bleibt:** Jeder Marker, der beim Weltenspiegel noch im
+**Was übrig bleibt:** Jeder Marker, der bei der Weltenfinsternis noch im
 Saal liegt, sind 50 Tote (der angebrochene so viele, wie noch
 draufstehen), dazu alle Toten aus den Toten-Würfen.
 
@@ -106,6 +104,6 @@ nicht.
 
 **Notiere, wie viele Menschen sterben** (Marker in der Halle × 50,
 dazu die Stadt). Das zählt später: Im Finale erweckt Vorgazhul pro
-100 Tote einen Glasdiener
+100 Tote einen Schattendiener
 (→ `Feinde/Daemon-Vorgazhul/Faehigkeiten/Faehigkeiten.md`, Teil 2), und
 wer gerettet wurde, wartet in Akt 7 im Lager vor der Kuppel.

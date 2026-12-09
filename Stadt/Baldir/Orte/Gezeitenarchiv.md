@@ -10,7 +10,7 @@ Strandgut-Kuriositäten; es riecht nach Wachs, Salz und altem Papier.
 - **Archivarin Nerida** → `NPC/Archivarin-Nerida/`
 - **Die Tafeln vom Kreis der Zweihundert** (Keller, Kiste mit
   Steintafeln, ca. 5.000 Jahre alt): Quelle der Legende vom
-  Spiegelherrn → Handout: `Story/Spieler/Handout-Hinweise-Baldir.md`
+  Schattenherrn → Handout: `Story/Spieler/Handout-Hinweise-Baldir.md`
 - **Das Gezeitenorakel** (7. Stock): Messing-Mechanik aus Pendeln und
   Mondrädern, berechnet Ebbe und Flut auf die Stunde genau (für die
   Fischer und den Hafen). Es gibt außerdem einmal im Jahr,

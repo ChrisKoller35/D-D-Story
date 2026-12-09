@@ -1,6 +1,6 @@
-# Hauptquest: Der Spiegeldämon
+# Hauptquest: Der Schattendämon
 
-**Ziel:** Vorgazhul, den Spiegelherrn, besiegen und Thalendor befreien.
+**Ziel:** Vorgazhul, den Schattenherrn, besiegen und Thalendor befreien.
 
 ## Quest-Etappen (mit Verweisen)
 
@@ -24,7 +24,7 @@
    auf dem Rückweg Phaes zweites Erscheinen (Sternenglut, Wunder)
    → `Story/Erzaehler/06-Dungeon-Hammerfeste.md`
 7. **Das Finale** – Rückkehr; Vorgazhul ist angekommen und greift
-   an; Siegel-Ritual bricht seinen Spiegelkern, Phase 2, Sieg; danach
+   an; Siegel-Ritual bricht seinen Schattenkern, Phase 2, Sieg; danach
    Phaes letztes Angebot (ungenutztes Wunder = ganze Stadt zurück)
    → `Story/Erzaehler/07-Finale.md`
 
@@ -37,11 +37,11 @@
 
 ## Zeitdruck (sichtbar machen!)
 
-Die Spiegelkuppel wächst um **ein Dorf pro Woche** – und mit ihr
+Die Kuppel der Dunkelheit wächst um **ein Dorf pro Woche** – und mit ihr
 Vorgazhuls Macht (vor 5.000 Jahren brauchte es 200 Magier, weil er zu
 lange in der Welt war). Rechne mit:
 Flucht + Reise (4 Tage) + Baldir (1–2 Tage) + Hammerfeste (1 Tag) +
 Rückreise (4 Tage) ≈ **zwei Wochen = zwei geschluckte Dörfer**.
 Trödelt die Gruppe wochenlang, lass sie die Folgen sehen (leere,
-verspiegelte Dörfer auf der Rückreise) – kein hartes Fail, aber
+erloschene Dörfer auf der Rückreise) – kein hartes Fail, aber
 fühlbare Verantwortung.

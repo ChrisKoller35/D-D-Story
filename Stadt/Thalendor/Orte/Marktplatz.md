@@ -14,7 +14,6 @@ Tabellen in `Story/Erzaehler/01b-Festspiele.md`).
   (Henna → `../Beschreibung.md`), am Brunnenrand der Klapptisch des
   **Flinken Pit** (Hütchenspiel)
 
-**Im Finale:** Der Markt ist ein Spiegelfeld – Stände aus Glas,
-reglose Gespiegelte zwischen den Buden. Perfekt für den Anmarsch zur
-Festhalle: Splittersprung-Gelände für Vorgazhul, Deckung und
+**Im Finale:** Der Markt ist ein Schattenfeld – Stände schwarz wie Kohle, reglose Erloschene zwischen den Buden. Perfekt für den Anmarsch zur
+Festhalle: Schattensprung-Gelände für Vorgazhul, Deckung und
 Schleichwege für die Helden.

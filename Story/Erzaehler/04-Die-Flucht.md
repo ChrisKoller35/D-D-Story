@@ -52,9 +52,8 @@ selbst zu beschleunigen). Raus aus der Halle reicht nicht: Wer
 10 Aufladungen hat (→ Kapitel 2, Regel 3 und 4).
 
 Ein paar Stunden später, von einem Hügel aus: ein **lautloser
-violetter Blitz** über Thalendor. Der Weltenspiegel. Vorgazhul ist
-angekommen. Über der Stadt wölbt sich fortan eine flirrende Kuppel aus
-verkehrtem Licht. Niemand kommt mehr hinein oder heraus. Das ist die
+violetter Blitz** über Thalendor. Die Weltenfinsternis. Vorgazhul ist
+angekommen. Über der Stadt wölbt sich fortan eine flirrende Kuppel aus lebender Dunkelheit. Niemand kommt mehr hinein oder heraus. Das ist die
 sichtbare Sanduhr der Kampagne. Wer gerettet wurde, sitzt jetzt mit
 den Helden auf diesem Hügel – lass sie die Gesichter sehen.
 
@@ -79,7 +78,7 @@ anderem ein gefallener Held zurückholen lässt.
 ### Szenario A · ⭐ Optimal: Sie fliehen rechtzeitig und nehmen Leute mit
 
 Sie holen, wen sie holen können, gehen bei etwa 8 Aufladungen und
-sind über die 1-km-Grenze, bevor der Weltenspiegel kommt. Vom Hügel
+sind über die 1-km-Grenze, bevor die Weltenfinsternis kommt. Vom Hügel
 aus sehen sie den violetten Blitz. Lass die Geretteten Gesichter haben
 (Mira, Baldric, Alma). → Kapitel 4b.
 
@@ -92,7 +91,7 @@ dreht sich", „Euer Bauch sagt: jetzt"). Rennen sie bei 9 Aufladungen
 los, wird es knapp: Abkürzung über die Mühlenbrücke (Baldric oder Alma
 kennen sie) oder ein Held trägt jemanden – Athletik DC 13 pro Person,
 die nicht selbst laufen kann. Wer bei 10 noch im Umkreis ist, stirbt im
-Weltenspiegel. Im 1. Durchlauf: Kapitel 3. Im 2. Durchlauf: Tod – es
+Weltenfinsternis. Im 1. Durchlauf: Kapitel 3. Im 2. Durchlauf: Tod – es
 sei denn, die Gruppe gibt Phaes **einziges Wunder** für diese Person
 aus (→ Kapitel 4b).
 
@@ -101,7 +100,7 @@ aus (→ Kapitel 4b).
 Einer bleibt, um Leute zu holen, die anderen gehen. Spiele beide
 Stränge kurz abwechselnd. Der Zurückgebliebene hat die Fluchtrechnung
 oben für sich allein; wer es nicht mehr schafft, stirbt im
-Weltenspiegel und kann nur noch durch Phaes Wunder zurückkommen
+Weltenfinsternis und kann nur noch durch Phaes Wunder zurückkommen
 (→ Kapitel 4b).
 
 **🔀 Ganz andere Verläufe**
@@ -109,7 +108,7 @@ Weltenspiegel und kann nur noch durch Phaes Wunder zurückkommen
 ### Szenario D · 🔀 Ganz anders: Sie greifen auf dem Weg hinaus doch an
 
 Alte Gewohnheit: Ein versiegelter Ausgang wird zerschlagen (+1
-Aufladung), ein Glasdiener angegriffen (+1). Jede Aufladung ist eine
+Aufladung), ein Schattendiener angegriffen (+1). Jede Aufladung ist eine
 Stunde weniger. Lass sie die Marker sehen (2. Durchlauf) und sag klar:
 Jeder Schlag verkürzt die Flucht.
 
@@ -127,15 +126,15 @@ Menge folgt nicht. Wer so geht, rettet nur, wen er an der Hand mitzieht
 ### Szenario F · 🔀 Ganz anders: Sie verstecken sich in der Stadt statt zu fliehen
 
 Keller, Kirche, Brunnenschacht: nichts davon rettet. Der
-Weltenspiegel reicht 1 km in jede Richtung, auch nach unten. Lass es
+Weltenfinsternis reicht 1 km in jede Richtung, auch nach unten. Lass es
 Alma oder Baldric sagen, falls die Spieler es nicht glauben: „Mein
 Großvater hat erzählt, was damals mit dem alten Keller passiert ist."
-Im 2. Durchlauf endet das als „Der Spiegel gewinnt" – es sei denn, sie
+Im 2. Durchlauf endet das als „Die Dunkelheit gewinnt" – es sei denn, sie
 überlegen es sich rechtzeitig anders.
 
 ---
 
 ## Übergang
 
-Die Gruppe ist außerhalb des Umkreises, der Weltenspiegel ist
+Die Gruppe ist außerhalb des Umkreises, die Weltenfinsternis ist
 geschehen → **Kapitel 4b: Phae, das Sternenlicht**.

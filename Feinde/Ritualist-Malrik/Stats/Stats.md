@@ -2,7 +2,7 @@
 
 Der Ritualist, der Vorgazhul beschwört
 (→ `Story/Erzaehler/02-Ritual-und-Daemon.md`). Ein gebrochener
-ehemaliger Priester, der glaubt, die Welt „verdiene ihren Spiegel".
+ehemaliger Priester, der glaubt, die Welt „verdiene ihre Dunkelheit".
 
 | | |
 |---|---|

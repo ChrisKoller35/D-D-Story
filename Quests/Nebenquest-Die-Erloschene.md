@@ -1,14 +1,13 @@
-# Nebenquest: Die Gespiegelte (Baldir)
+# Nebenquest: Die Erloschene (Baldir)
 
 **Auslöser:** Im Flüchtlingslager am Nordkai (→ `Stadt/Baldir/Orte/Hafen.md`)
 oder als Mob-Szene in der Stadt (→ `Story/Erzaehler/05-Baldir.md`,
 Szenario C).
 
 **Situation:** Die Flüchtlingsfrau **Jola** aus einem Dorf nahe
-Thalendor hat eine spiegelglatte Brandnarbe am Arm – sie hat die
+Thalendor hat eine kohlschwarze Brandnarbe am Arm – sie hat die
 wachsende Kuppel berührt und überlebt. Abergläubische nennen sie
-„die Gespiegelte" und wollen sie aus der Stadt werfen: „Sie bringt
-den Spiegel her!"
+„die Erloschene" und wollen sie aus der Stadt werfen: „Sie bringt die Dunkelheit her!"
 
 **Wahrheit:** Die Narbe ist harmlos – ABER: In ihr sieht man bei
 Kerzenlicht einen Wimpernschlag lang **die Festhalle von Thalendor,

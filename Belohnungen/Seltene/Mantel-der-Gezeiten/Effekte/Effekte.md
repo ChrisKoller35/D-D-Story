@@ -12,13 +12,13 @@
 - Schwieriges Gelände aus Wasser, Schlamm oder Trümmern kostet keine
   Extra-Bewegung.
 
-## Durch die Spiegelkuppel (Schlüsselfunktion fürs Finale)
+## Durch die Kuppel der Dunkelheit (Schlüsselfunktion fürs Finale)
 
-Die Spiegelkuppel um Thalendor
+Die Kuppel der Dunkelheit um Thalendor
 (→ `Stadt/Thalendor/Beschreibung.md`) behandelt den Träger wie
 Wasser eine Strömung: Er kann hindurchgehen – und dabei **bis zu
 6 Kreaturen an den Händen haltend mitziehen** (Kette bilden, dauert
-1 Minute, fühlt sich an wie Tauchen durch kaltes Glas).
+1 Minute, fühlt sich an wie Tauchen durch eiskaltes, schwarzes Wasser).
 Ohne den Mantel gibt es keinen bekannten Weg hinein.
 
 ## Gezeitenstoß (1× pro lange Rast)

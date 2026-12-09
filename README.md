@@ -1,4 +1,4 @@
-# D&D Story-Projekt: Der Spiegeldämon
+# D&D Story-Projekt: Der Schattendämon
 
 Kampagnen-Projekt für Dungeons & Dragons. Synchronisiert über GitHub
 (https://github.com/ChrisKoller35/D-D-Story) zwischen mehreren PCs.
@@ -15,7 +15,7 @@ Kampagnen-Projekt für Dungeons & Dragons. Synchronisiert über GitHub
     - **Karten/** – Bildkarten zu den Kapiteln (Hirsefurt, Thalendor) zum Herzeigen am Tisch
   - **Spieler/** – Handouts und Elemente, die die Spieler bekommen/spielen (Fest-Flyer auch als Bild `Festflyer-Thalendor.png`)
 - **Landkarte/** – Übersichtskarte des Landes Valdoren (`Landkarte-Valdoren.png`, Legende und Entfernungen in `Landkarte.md`)
-- **NPC/** – alle Nichtspielercharaktere (außer den Arena-Figuren), pro NPC ein Ordner mit `Beschreibung.md` und Bild `Bild.png`; Hauptfiguren zusätzlich mit
+- **NPC/** – alle Nichtspielercharaktere (außer den Arena-Figuren), pro NPC ein Ordner mit `Beschreibung.md` (Bilder folgen später); Hauptfiguren zusätzlich mit
   - **Stats/** und **Faehigkeiten/**
   - **Uebersicht.md** – alle NPCs auf einen Blick: Bild, dann ein paar Sätze
 - **Feinde/** – Gegner der Hauptstory, pro Feind ein Ordner mit

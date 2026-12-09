@@ -9,7 +9,7 @@
 
 Baldir: Möwen, Salzgeruch, windschiefe Häuser am Kliff, der große
 Gezeitenturm mit dem Archiv. Die Stimmung ist angespannt – Flüchtlinge
-aus Richtung Thalendor treffen ein, Gerüchte über die „Spiegelkuppel"
+aus Richtung Thalendor treffen ein, Gerüchte über die „Kuppel der Dunkelheit"
 machen die Runde.
 
 ## Das Gezeitenarchiv
@@ -23,13 +23,13 @@ Die Helden beschreiben, was sie in Thalendor erlebt haben. Nerida
 hört zu, stellt präzise Fragen („Zehnmal geglüht, sagt ihr? Nicht
 neunmal?") und verschwindet dann zwischen den Regalen.
 
-- Die Recherche dauert **einen halben Tag** (bis zum Abend).
+- Die Recherche dauert **eine Stunde**.
 - Helfen die Helden mit (Nachforschung oder Geschichte DC 13, je
-  Held ein Wurf): Jeder Erfolg verkürzt die Suche um eine Stunde,
-  und der Held findet selbst ein Bruchstück (siehe unten) – er darf
-  es vorlesen. Das macht die Szene zum Spiel statt zum Vortrag.
+  Held ein Wurf): Wer Erfolg hat, findet selbst ein Bruchstück (siehe
+  unten) – er darf es vorlesen. Das macht die Szene zum Spiel statt
+  zum Vortrag.
 - Wer nicht hilft: Zeit für Hafen, Taverne oder die Nebenquests
-  (→ `Quests/Nebenquest-Die-Gespiegelte.md`,
+  (→ `Quests/Nebenquest-Die-Erloschene.md`,
   `Quests/Nebenquest-Schmuggler.md`).
 
 ### Schritt 2: Was Nerida findet
@@ -38,7 +38,7 @@ Ganz unten im Turm, in einer Kiste mit Steintafeln in einer toten
 Küstensprache, die nur sie lesen kann
 (→ Handout: `Story/Spieler/Handout-Hinweise-Baldir.md`):
 
-> Vor etwa **5.000 Jahren** stieg der Spiegelherr schon einmal in die
+> Vor etwa **5.000 Jahren** stieg der Schattenherr schon einmal in die
 > Welt. Er wurde nicht getötet, er wurde **versiegelt** – und auch das
 > gelang nur knapp. Es brauchte **zweihundert Magier**, die tagelang
 > den Bann webten, und **vier Kämpfer**, die mit vier magischen
@@ -47,7 +47,7 @@ Küstensprache, die nur sie lesen kann
 > nur eine: **Serenya die Stille**.
 
 Die vier Gegenstände: **Klinge der Stille, Siegel des
-Spiegelbrechers, Amulett der Traumwache, Mantel der Gezeiten**
+Schattenbrechers, Amulett der Traumwache, Mantel der Gezeiten**
 (→ `Belohnungen/Seltene/`).
 
 ### Schritt 3: Der Schock – die Gegenstände wurden gestohlen
@@ -80,7 +80,7 @@ Zeugen sahen **graue Kutten mit tiefen Kapuzen und Sicheln aus Silber**.
 
 > **Aha-Moment für die Spieler:** Das sind die Kultisten aus
 > Thalendor (→ `Feinde/Kultisten/`)! Der Kult hat die einzigen
-> Waffen gegen den Spiegelherrn gestohlen, *bevor* Malrik das Ritual
+> Waffen gegen den Schattenherrn gestohlen, *bevor* Malrik das Ritual
 > wirkte. Lass die Spieler das selbst zusammensetzen.
 
 **Die Verfolgung:** Die Diebe ruderten durch den Flutkanal aufs Meer
@@ -158,7 +158,7 @@ Festungsplan und Warnungen (→ Szenario G).
 
 ### Szenario C · ➖ Leichte Abweichung: Ärger in der Stadt
 
-Flüchtlingskrise: Ein aufgebrachter Mob will einen „Spiegelgezeichneten"
+Flüchtlingskrise: Ein aufgebrachter Mob will einen „Schattengezeichneten"
 (harmloser Flüchtling mit Brandnarbe) aus der Stadt werfen. Greifen die
 Helden ein, gewinnen sie Ansehen – Nerida hört davon und kommt dann
 VON SICH AUS auf sie zu (eleganter Quest-Einstieg). Ignorieren sie es,

@@ -13,10 +13,10 @@ Wer es trägt, schläft tief und traumlos-ruhig – und wacht immer
 Auf der Fassung, winzig graviert: *„Einer bleibt wach."*
 
 **Herkunft:** Einer der vier Gegenstände, mit denen vor 5.000 Jahren
-der Spiegelherr aufgehalten wurde; getragen von **Ilwe der Wachenden, die beim Siegeln fiel**. Seitdem
+der Schattenherr aufgehalten wurde; getragen von **Ilwe der Wachenden, die beim Siegeln fiel**. Seitdem
 im Gewölbe der Vier unter dem Gezeitenturm von Baldir verwahrt
 (neben den Gräbern der Vier),
-vor sechs Wochen vom Spiegelkult gestohlen, zu finden in der
+vor sechs Wochen vom Kult der Dunkelheit gestohlen, zu finden in der
 Tresorkammer der Hammerfeste im Grauhorn
 (→ `Dungeon/Hammerfeste-Grauhorn/Beschreibung.md`, Raum 7).
 

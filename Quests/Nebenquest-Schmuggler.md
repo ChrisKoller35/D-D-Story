@@ -5,8 +5,7 @@
 Hafenmeisterin Brenka zahlt 50 Gold für Hinweise auf Schmuggler.
 
 **Situation:** Eine Schmugglerbande nutzt das Chaos der
-Flüchtlingskrise: Sie verkauft überteuerte „Schutzamulette gegen den
-Spiegel" (wertloser Glasschmuck) und schmuggelt nebenbei
+Flüchtlingskrise: Sie verkauft überteuerte „Schutzamulette gegen die Dunkelheit" (wertloser Glasschmuck) und schmuggelt nebenbei
 Panik-Profitware (Salz, Waffen) an der Hafensteuer vorbei. Lager:
 eine Felsnische **auf halbem Weg zur Bucht unter dem Grauhorn** – die
 Quest führt die Helden wie zufällig an ihren Dungeon-Weg heran.

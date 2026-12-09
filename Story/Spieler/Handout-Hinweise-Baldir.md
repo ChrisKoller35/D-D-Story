@@ -1,6 +1,6 @@
 # Handout: Aus den Gezeitenarchiven von Baldir
 
-*Nach einem halben Tag zwischen den Regalen kommt Archivarin Nerida
+*Nach einer Stunde zwischen den Regalen kommt Archivarin Nerida
 mit staubigen Händen zurück. Sie legt drei Steintafeln vor euch, so
 alt, dass die Kanten rund geschliffen sind. Die Schrift ist eine
 Küstensprache, die seit Jahrtausenden niemand mehr spricht. Sie
@@ -10,24 +10,23 @@ Küstensprache, die seit Jahrtausenden niemand mehr spricht. Sie
 
 **Tafeln vom Kreis der Zweihundert — etwa 5.000 Jahre alt**
 
-> ...und es stieg aus dem Riss ein Fürst der Spiegel, genannt
+> ...und es stieg aus dem Riss ein Fürst der Schatten, genannt
 > **Vorgazhul**, und keine Klinge vermochte ihn zu verwunden, denn
 > jede Wunde, die man ihm schlug, trug fortan der Schläger. Er hob
 > keine Hand gegen uns. Er wartete nur. Und mit jedem Schlag wuchs
-> sein verkehrtes Licht, und beim zehnten Glühen zerbrach er eine
-> ganze Stadt wie einen Krug – und war da. Ganz.
+> seine Dunkelheit, und beim zehnten Glühen löschte er eine ganze Stadt aus wie eine Kerze – und war da. Ganz.
 
 > Da riefen die Weisen zweihundert Magier zusammen, und sie webten
 > sieben Tage und sieben Nächte am Bann. Und vor ihnen standen
 > **vier**, die ihn aufhielten, mit vier Werkzeugen:
 >
-> - **eine Klinge, die kein Spiegel hört**,
-> - **ein Siegel, das Spiegel bricht**,
+> - **eine Klinge, die kein Schatten hört**,
+> - **ein Siegel, das Schatten bricht**,
 > - **ein Amulett, das über Träume wacht**,
 > - **einen Mantel, gewoben aus Gezeiten**.
 
-> Mit dem Siegel zerbrachen sie sein Herz aus Glas. Und als sein
-> Spiegel zerbrochen war, da war er nur noch ein Dämon – und Dämonen
+> Mit dem Siegel zerbrachen sie sein Herz aus Finsternis. Und als sein
+> Schatten zerrissen war, da war er nur noch ein Dämon – und Dämonen
 > kann man bezwingen. Doch er war zu lange in der Welt gewesen und zu
 > stark geworden. So banden ihn die Zweihundert in den Stein, und nur
 > knapp hielt der Bann. Von den Zweihundert sahen wenige den

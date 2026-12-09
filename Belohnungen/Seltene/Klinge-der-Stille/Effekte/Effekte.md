@@ -10,15 +10,15 @@ Trägers nicht. Gegen Kreaturen, die über Gehör oder Echo orten, haben
 Angriffe mit ihr Vorteil. (Gorrum in der Hammerfeste ortet über
 Erschütterung, nicht über Gehör – gegen ihn hilft das nicht.)
 
-## Der Spiegel hört sie nicht (gegen Vorgazhul, Finale)
+## Die Dunkelheit hört sie nicht (gegen Vorgazhul, Finale)
 
-- **Phase 1 (Spiegelkern intakt):** Ein Treffer mit der Klinge
+- **Phase 1 (Schattenkern intakt):** Ein Treffer mit der Klinge
   **unterdrückt Vorgazhuls Regeneration** bei seinem nächsten Zug,
   und sein **Echo der Tat** (Reaktion) wird nicht ausgelöst
   (→ `Feinde/Daemon-Vorgazhul/Faehigkeiten/Faehigkeiten.md`, Teil 2).
-- **Phase 2 (Gebrochener Spiegel):** Zusätzlich verursacht die Klinge
+- **Phase 2 (Gebrochener Schatten):** Zusätzlich verursacht die Klinge
   gegen Vorgazhul **+1W8 Schaden**, und der Träger nimmt keinen
-  Splitterpanzer-Schaden (→ `Feinde/Daemon-Vorgazhul/Stats/Stats.md`).
+  Dornenpanzer-Schaden (→ `Feinde/Daemon-Vorgazhul/Stats/Stats.md`).
 
 ## Zone der Stille (1× pro Kampf)
 

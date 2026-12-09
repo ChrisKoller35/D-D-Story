@@ -5,7 +5,7 @@
 ## Das Ritual – der Grundablauf
 
 **Malrik der Aschenpriester** (→ `Feinde/Ritualist-Malrik/`) wirkt das
-**Ritual der Spiegelung** offen im großen Festsaal der Festhalle,
+**Ritual der Finsternis** offen im großen Festsaal der Festhalle,
 mitten in der Party. Er steht **ganz vorne an der Bühne**, in der Hand
 einen **schwarzen Kristall**. Seine **4 Kultisten**
 (→ `Feinde/Kultisten/`) stehen **weit verteilt im Saal**, jeder in
@@ -66,7 +66,7 @@ Saalboden überspannt und an der Bühne zusammenläuft.
 **Die Ritualformel** (klingt so, wenn ein Spieler fragt):
 *„Ves'ra oth Vorgazhul, kael minnath. Ves'ra dûn, ves'ra dûn."*
 Übersetzt (nur mit Arkana/Religion, siehe unten): „Herr der tausend
-Gesichter, sieh uns an. Wir sind dein Spiegel. Nimm, was wir sind."
+Gesichter, sieh uns an. Wir sind dein Schatten. Nimm, was wir sind."
 
 ## Schritt 2: Die Entdeckung
 
@@ -238,9 +238,12 @@ auf die Bühne und reckt den Kristall in die Höhe.
 Panik aus.
 
 > Der Kristall zerspringt ohne einen Laut. Aus den Splittern wächst
-> ein Riss, senkrecht, drei Meter hoch, wie ein Spalt in einem Spiegel.
-> Durch ihn steigt eine Gestalt aus schwarzem, zersprungenem Glas. In
-> ihr spiegelt sich jeder im Saal – und alle Spiegelbilder lächeln.
+> ein Riss, senkrecht, drei Meter hoch, dahinter nur Schwarz.
+> Durch ihn tritt eine schlanke, drei Meter große Gestalt: grau-grüne
+> Haut, schwarze Hörner, ein Panzer aus dunklem Chitin mit violetten
+> Glutlinien, ein langer Schweif. Um sie liegt eine Aura aus lebender
+> Dunkelheit, in der sich jeder im Saal schemenhaft wiederfindet – und
+> alle Gesichter darin lächeln.
 > Dann löst sich die Starre. Und 300 Menschen schreien gleichzeitig.
 
 **Wer kann in der Sequenz was tun?**
@@ -271,7 +274,7 @@ Panik aus.
 
 ---
 
-## Vorgazhul, der Spiegelherr erscheint
+## Vorgazhul, der Schattenherr erscheint
 
 → Komplette Werte: `Feinde/Daemon-Vorgazhul/Stats/Stats.md`
 → Fähigkeiten: `Feinde/Daemon-Vorgazhul/Faehigkeiten/Faehigkeiten.md` (Teil 1)
@@ -289,9 +292,9 @@ angreift**.
 1. **Jeder Treffer auf Vorgazhul** (von Helden, NPCs, Kultisten) →
    Schaden wird auf den Angreifer reflektiert, und zwar **mal W4**
    (ein Wurf: 30 Schaden kommen als 30 bis 120 zurück), der
-   Spiegelschild erhält **+1 Aufladung**, und du würfelst auf der
+   Schattenschild erhält **+1 Aufladung**, und du würfelst auf der
    **W10-Tabelle „Ultra-Schlimm"**. Feindliche Zauber ohne Schaden
-   (Verbannung, Festhalten …) werden genauso gespiegelt.
+   (Verbannung, Festhalten …) werden genauso reflektiert.
 2. **Zauber auf andere:** Auf sich selbst geht alles normal.
    **Heilung auf einen Freund** kommt nur zur **Hälfte** an, und der
    Heiler nimmt den **gewürfelten Heilwert mal W4** als psychischen
@@ -302,23 +305,23 @@ angreift**.
    **+1 Aufladung pro Runde** von selbst: Er zehrt von den Zeugen. Ist
    der Saal leer, wird er ruhig und hungert nur noch langsam:
    **+1 pro Stunde**.
-4. **Spiegelbrut:** Bei der **4. Aufladung** zieht er den
+4. **Schattenbrut:** Bei der **4. Aufladung** zieht er den
    **Knochensichler** aus seiner Aura, bei der **8.** den
    **Glutherold** (→ `Feinde/Knochensichler/`, `Feinde/Glutherold/`).
-   Treffer auf die beiden werden **nicht** gespiegelt und geben keine
+   Treffer auf die beiden werden **nicht** reflektiert und geben keine
    Aufladung. Der Knochensichler geht immer auf den am schlimmsten
    verwundeten Helden los und bleibt im Saal (draußen ist man vor
    ihm sicher), der Glutherold jagt den Helden, der Vorgazhul zuletzt
    getroffen hat.
    Beide zerfallen, sobald Vorgazhul die Halle verlässt oder der
-   Weltenspiegel kommt.
-5. **Bei 10 Aufladungen** → **„Weltenspiegel"**: Alles im Umkreis von
+   Weltenfinsternis kommt.
+5. **Bei 10 Aufladungen** → **„Weltenfinsternis"**: Alles im Umkreis von
    **1 km stirbt**, Vorgazhul ist **angekommen**. (Beim ersten
    Durchlauf mit Helden im Umkreis führt das zu Kapitel 3 – dem
    Erwachen.)
 
 **Die Aufladungen zählen:** Im **1. Durchlauf** zählst du verdeckt mit
-und beschreibst nur in der Fiktion, wie der Spiegel sich füllt (Risse,
+und beschreibst nur in der Fiktion, wie die Dunkelheit um ihn dichter wird (Risse,
 die sich schließen, ein Leuchten, das stärker wird). **Erst im
 2. Durchlauf** (→ Kapitel 3) legst du 10 Münzen/Marker offen auf den
 Tisch und drehst pro Aufladung eine um. Dann wissen die Spieler, was
@@ -383,7 +386,7 @@ Ereignis. Bei der 4. Aufladung springt der Knochensichler aus der Aura,
 bei der 8. der Glutherold. Spätestens dann begreifen sie das Muster. Beschreibe die
 Aufladungen deutlich, und **betone, dass er nie zurückschlägt** („Er
 hebt nicht einmal die Hand. Er lächelt nur."). Wenn sie nicht
-aufhören → 10 Aufladungen → Weltenspiegel → **alle tot** → Kapitel 3
+aufhören → 10 Aufladungen → Weltenfinsternis → **alle tot** → Kapitel 3
 (Traum-Erwachen).
 
 ### Szenario C · ➖ Leichte Abweichung: Sie verhandeln oder beleidigen ihn
@@ -392,7 +395,7 @@ Vorgazhul **redet gern** – arrogant, höflich, grausam. Er beantwortet
 sogar Fragen (wahrheitsgemäß, aber verdreht). Eine Beleidigung
 lächelt er weg („Ich habe schon Schlimmeres über mich gehört. Von
 euch."). Verhandlung bringt keine Rettung, aber Infos: Er
-nennt sich „der Spiegel eurer Taten" und sagt Sätze wie „Ihr könnt
+nennt sich „der Schatten eurer Taten" und sagt Sätze wie „Ihr könnt
 mich nicht schlagen. Ihr könnt mir nur ausweichen." (Hinweis auf
 Flucht!) oder „Ich tue euch nichts. Ich muss euch nichts tun."
 (Hinweis: Er greift nicht an!)
@@ -457,8 +460,7 @@ Gäste im Saal sind. Und dann
 der emotionale Anker: **Baldric** (oder Schmied Grom) greift den Dämon
 heldenhaft mit einem Stuhlbein an, um die Gäste zu beschützen →
 Reflexion, Baldric stirbt an seinem eigenen Schlag, W10-Tabelle.
-Irgendwann schwebt Vorgazhul zu den Helden („Verstecken? Vor einem
-Spiegel?"). Ein Keller im Umkreis von 1 km rettet niemanden.
+Irgendwann schwebt Vorgazhul zu den Helden („Verstecken? Vor eurem eigenen Schatten?"). Ein Keller im Umkreis von 1 km rettet niemanden.
 
 **🔀 Ganz andere Verläufe**
 
@@ -467,7 +469,7 @@ Spiegel?"). Ein Keller im Umkreis von 1 km rettet niemanden.
 **Flucht funktioniert – und sie ist nicht schwer.** Keine Gegner,
 kein Kampf: Vorgazhul kann in diesem Zustand nicht angreifen, er
 verfolgt sie nicht und ist an den Ritualort gebunden. Die
-Nebenausgänge werden nacheinander zu Glas, aber das **große Portal
+Nebenausgänge füllen sich nacheinander mit harter Dunkelheit, aber das **große Portal
 bleibt immer offen**: Die Helden laufen mit dem Strom der Gäste durch
 die Halle hinaus auf den Markt (→ `Stadt/Thalendor/Orte/Festhalle.md`).
 Es geht
@@ -517,18 +519,18 @@ Dämon. Jetzt müssen sie noch begreifen, dass auch sie fliehen müssen:
 | Den Kristall aus Malriks Hand reißen | Geht nicht: Er ist mit der Hand verwachsen. Hand abschlagen = Malrik fällt (→ Szenario D). |
 | Einem Kultisten die Sichel wegnehmen | Er stirbt bei 0:00 trotzdem: Er beißt sich die Zunge durch, oder sein Herz bleibt einfach stehen. Die Sichel ist nur Show. |
 | Die Formel stören, laut dagegen singen (Auftreten) | Lustig, aber zu schwach. Die Kultisten hören nur sich selbst. Kostet 30 Sekunden. |
-| *Verbannung* / *Magie bannen* auf ihn | Gespiegelt: Der Wirker wird 1 Minute in eine Spiegelwelt verbannt, +1 Aufladung, W10 |
+| *Verbannung* / *Magie bannen* auf ihn | Reflektiert: Der Wirker wird 1 Minute in eine Welt aus Dunkelheit verbannt, +1 Aufladung, W10 |
 | Einen Freund heilen | Der Freund bekommt die Hälfte, der Heiler nimmt Heilwert mal W4 als psychischen Schaden. Sich selbst heilen geht normal. |
-| Einen Freund segnen, hasten, stärken | Wirkt – und Vorgazhul hat denselben Effekt, solange der Zauber läuft. Sein Spiegelbild leuchtet mit. |
+| Einen Freund segnen, hasten, stärken | Wirkt – und Vorgazhul hat denselben Effekt, solange der Zauber läuft. Seine Aura leuchtet mit. |
 | Ihn selbst heilen oder segnen | Nichts Feindliches → nichts passiert. Er bedankt sich höflich. |
-| Den Knochensichler oder Glutherold angreifen | Geht ganz normal: kein Spiegel, keine Aufladung. Aber jede Runde Kampf dreht einen Marker um. |
-| Ihn einmauern, Türen verbarrikadieren | Kein Angriff → keine Aufladung, aber nutzlos: Er gleitet durch jede Glasfläche. |
-| Ihm einen Spiegel vorhalten | Er betrachtet sich entzückt und hält einen Monolog – 1 Runde versiegelt er keinen Ausgang. Kleiner Bonus für Kreativität. |
+| Den Knochensichler oder Glutherold angreifen | Geht ganz normal: keine Reflexion, keine Aufladung. Aber jede Runde Kampf dreht einen Marker um. |
+| Ihn einmauern, Türen verbarrikadieren | Kein Angriff → keine Aufladung, aber nutzlos: Er gleitet durch jeden Schatten. |
+| Ihm eine Fackel oder einen Lichtzauber entgegenhalten | Er betrachtet das Licht entzückt und hält einen Monolog über Schatten – 1 Runde versiegelt er keinen Ausgang. Kleiner Bonus für Kreativität. |
 | Die Festhalle anzünden | Feuer auf ihn = Treffer (+1 Aufladung). Und 300 Gäste in einer brennenden Halle. Sehr schlechte Idee. |
 | Sich ihm anschließen / ihn anbeten | Er nimmt an und verlangt einen Beweis: „Schlag mich. Einmal." |
 | Den alten Bann am Leylinien-Knoten neu zeichnen (Arkana) | Arkana DC 20 und 3 Runden: Es bremst ihn nicht, aber verrät, dass hier schon einmal ein Siegel lag (Hinweis auf Kapitel 5). |
 | Absichtlich sterben, um den Traum zu erzwingen | 1. Durchlauf: geht (alle wachen auf, sobald alle tot sind). 2. Durchlauf: **kein Traum mehr.** |
-| Ihn mit Teleport (*Dimensionstür*) wegbringen | Feindlich → gespiegelt, der Wirker landet irgendwo in der Halle, +1 Aufladung |
+| Ihn mit Teleport (*Dimensionstür*) wegbringen | Feindlich → reflektiert, der Wirker landet irgendwo in der Halle, +1 Aufladung |
 
 ---
 
@@ -538,5 +540,4 @@ Alle Helden tot (1. Durchlauf) → **Kapitel 3: Traum und Neustart**.
 Flucht gelungen (komplette Gruppe) → **Kapitel 4** (dann gab es keinen
 Traum – siehe Kapitel 3, Kasten „Was, wenn sie sofort fliehen?").
 Alle Helden tot im **2. Durchlauf** → kein Traum mehr: Ende „Die Retter
-von Thalendor" (wenn sie die Stadt evakuiert haben) oder „Der Spiegel
-gewinnt" (→ `Story/Story-Gesamt.md`, „Mögliche Enden").
+von Thalendor" (wenn sie die Stadt evakuiert haben) oder „Die Dunkelheit gewinnt" (→ `Story/Story-Gesamt.md`, „Mögliche Enden").
