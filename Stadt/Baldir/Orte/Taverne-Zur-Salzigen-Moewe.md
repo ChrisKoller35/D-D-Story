@@ -1,5 +1,8 @@
 # Taverne „Zur Salzigen Möwe" (Baldir)
 
+**Lage:** Viertel Der Kai, erste Terrasse über dem Hafen, Nr. 10 auf der
+Skizze (→ `Stadt/Baldir/Beschreibung.md`). Wirtin: **Dörte Hallig**.
+
 Kneipe direkt über dem Hafen, in ein altes Schiffsheck hineingebaut –
 die Theke ist ein echter Kiel. Voll ab Sonnenuntergang.
 

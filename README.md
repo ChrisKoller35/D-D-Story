@@ -24,7 +24,7 @@ Kampagnen-Projekt für Dungeons & Dragons. Synchronisiert über GitHub
   - **Feinde/** – Dungeon-Gegner, gleiche Struktur wie oben
 - **Stadt/** – Die beiden Städte
   - **Thalendor/** – Stadt des Fests (mit Unterordner **Orte/**)
-  - **Baldir/** – Stadt am Meer (mit Unterordner **Orte/**)
+  - **Baldir/** – Stadt am Meer, in den Hang über der Sichelbucht gebaut (mit Unterordner **Orte/**); Skizze von oben `Baldir-Skizze-von-oben.png`, anklickbare Karte `Baldir-Karte-anklickbar.html`, beides neu erzeugen mit `Werkzeug/baldir-erzeugen.py`
 - **Quests/** – Haupt- und Nebenquests
 - **Belohnungen/** – Belohnungen; seltene Gegenstände je mit Unterordner **Effekte/**
   - **Spezialausruestung/** – Ausrüstung aus Baldir für den Dungeon (nur auf Nachfrage), gleiche Struktur
