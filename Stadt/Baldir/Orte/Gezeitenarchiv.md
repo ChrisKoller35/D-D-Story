@@ -1,5 +1,8 @@
 # Das Gezeitenarchiv (Baldir)
 
+**Lage:** Viertel Turmhöhe, Nr. 1 auf der Skizze (→ `Stadt/Baldir/Beschreibung.md`).
+Der Flutkanal mündet am Fuß des Kliffs an der Spitze der Landzunge.
+
 Im **Gezeitenturm**, dem alten Leuchtturm auf dem höchsten Punkt der
 Stadt. Sieben Stockwerke Bücher, Seekarten, Schiffstagebücher und
 Strandgut-Kuriositäten; es riecht nach Wachs, Salz und altem Papier.

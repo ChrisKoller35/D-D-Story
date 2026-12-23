@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baldir Stadtkarte</title>
+<meta name="claude:search" content="Anklickbare Karte der Fantasy-Hafenstadt Baldir von oben, in einen Hang über einer Bucht gebaut. Ein Klick auf ein Viertel zoomt hinein und zeigt nummerierte Gebäude, Geschäfte, Plätze und Tore mit kurzer Beschreibung. Gezeichnete Pergamentkarte mit dunkler Seitenleiste, Stadtplan für ein Pen-and-Paper-Rollenspiel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400;1,700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout: Karte links, füllt die Höhe; dunkle Tintenleiste rechts mit Legende des gewählten Viertels */
+  --ink:#16263b;        /* Leiste */
+  --ink-2:#1f3552;      /* Karten in der Leiste */
+  --paper:#ead9ae;      /* Kartenrand */
+  --text:#f1e8d2;       /* Text auf Tinte */
+  --muted:#a9b6c6;
+  --brass:#e2a93b;      /* Akzent */
+  --line:#34496a;
+  --display:'Alegreya', Georgia, 'Times New Roman', serif;
+  --body:'Alegreya Sans', 'Segoe UI', system-ui, sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--ink);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.45}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 400px;height:100%}
+.mapwrap{position:relative;background:var(--paper);min-height:0;overflow:hidden}
+#map{display:block;width:100%;height:100%;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#map.drag{cursor:grabbing}
+#map.drag .hit{pointer-events:none}
+.zoom{position:absolute;right:16px;bottom:14px;display:flex;flex-direction:column;gap:6px}
+.zoom button{width:42px;height:42px;font:700 24px/1 var(--body);color:var(--ink);background:rgba(243,230,196,.95);border:2px solid var(--ink);border-radius:6px;cursor:pointer;box-shadow:0 2px 0 var(--ink);padding:0}
+.zoom button:hover,.zoom button:focus-visible{background:var(--brass);outline:none}
+.zoom button:disabled{opacity:.45;cursor:default;background:rgba(243,230,196,.95)}
+.zoom .fitb{font-size:19px}
+.back{position:absolute;left:16px;top:58px;font:700 16px var(--body);color:var(--ink);background:var(--brass);border:2px solid var(--ink);border-radius:6px;padding:8px 14px;cursor:pointer;box-shadow:0 2px 0 var(--ink)}
+.back[hidden]{display:none}
+.opts{position:absolute;left:16px;top:16px;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100% - 140px)}
+.opts button{font:700 14px var(--body);color:var(--ink);background:rgba(243,230,196,.95);border:2px solid var(--ink);border-radius:6px;padding:6px 11px;cursor:pointer;box-shadow:0 2px 0 var(--ink)}
+.opts button:hover,.opts button:focus-visible{background:#f7edd2;outline:none;border-color:#8a5a12}
+.opts button[aria-pressed="true"]{background:var(--brass)}
+.back:hover{filter:brightness(1.08)}
+.hint{position:absolute;left:16px;bottom:14px;margin:0;font:italic 17px var(--display);color:#2d2114;background:rgba(243,230,196,.88);padding:4px 12px;border-radius:4px;pointer-events:none}
+aside{overflow-y:auto;padding:22px 22px 28px;border-left:3px solid #0d1826;min-height:0}
+h1{font:700 40px/1 var(--display);margin:0 0 4px;letter-spacing:.5px;text-wrap:balance}
+h2{font:700 15px var(--body);text-transform:uppercase;letter-spacing:1.5px;color:var(--brass);margin:24px 0 10px}
+.sub{font:italic 18px var(--display);color:var(--muted);margin:0 0 16px}
+p{margin:0 0 12px;max-width:60ch}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}
+.facts div{background:var(--ink-2);border-radius:6px;padding:8px 10px}
+.facts dt{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
+.facts dd{margin:0;font:700 19px var(--display);font-variant-numeric:tabular-nums}
+.facts .wide{grid-column:1/-1}
+.facts .wide dd{font:400 16px var(--body)}
+ul.dl,ol.pl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.dl button{width:100%;text-align:left;font:inherit;color:inherit;background:var(--ink-2);border:1px solid var(--line);border-radius:6px;padding:9px 12px;cursor:pointer;display:grid;grid-template-columns:14px 1fr auto;gap:10px;align-items:center}
+.dl button:hover,.dl button:focus-visible{border-color:var(--brass);outline:none}
+.dl .sw{width:14px;height:14px;border-radius:3px;border:1px solid rgba(0,0,0,.5)}
+.dl b{font:700 18px var(--display)}
+.dl small{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.dl .wo{grid-column:2/-1;color:var(--muted);font-size:14px;margin-top:-6px}
+.pl li{display:grid;grid-template-columns:30px 1fr;gap:10px;padding:8px 10px;border-radius:6px;border:1px solid transparent;cursor:pointer}
+.pl li:hover,.pl li.on{background:var(--ink-2);border-color:var(--brass)}
+.pl .n{width:28px;height:28px;border-radius:50%;background:#1f3a5f;border:2px solid #fff;color:#fff;font:700 14px var(--body);display:grid;place-items:center;font-variant-numeric:tabular-nums}
+.pl .n.s{background:var(--brass);color:var(--ink);border-color:var(--ink)}
+.pl b{font:700 18px var(--display);display:block}
+.pl span{font-size:15px;color:#d7dde6}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted);margin-top:14px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid #fff}
+/* map */
+#map .lab{paint-order:stroke;stroke:#f3e6c4;stroke-width:7px;stroke-linejoin:round;fill:#2d2114}
+#map .hit{fill:rgba(31,58,95,0);cursor:pointer;transition:fill .15s}
+#map .hit:hover{fill:rgba(31,58,95,.2)}
+#map.zoomed .hit{fill:rgba(234,217,174,.62)}
+#map.zoomed .hit:hover{fill:rgba(234,217,174,.3)}
+#map.zoomed .hit.sel{fill:none;pointer-events:none}
+#map .detail{display:none}
+#map .detail.on{display:block}
+#map.zoomed .dist,#map.zoomed .sq,#map.zoomed .gate,#map.zoomed .sm,#map.zoomed .out,#map.zoomed .sea,#map.zoomed .hl{display:none}
+#map.nosmall .hl{display:none}
+/* Knöpfe: nur Viertelnamen / allgemeine Bezeichnungen im Umland */
+#map.nosmall text.lab:not(.dist),#map.nosmall .out.nm,#map.nosmall .out.dir,#map.nosmall .mk .ml{display:none}
+#map.generic .out.nm{display:none}
+#map.generic:not(.zoomed) .out.gen{display:inline}
+#map.lz text.lab,#map.lz text.out{font-size:calc(var(--fs,20px)*var(--lz,1)) !important;stroke-width:calc(7px*var(--lz,1))}
+#map.lz.zoomed text.sm{font-size:calc(12px*var(--lz,1)) !important;stroke-width:calc(4px*var(--lz,1));fill:#5a4630}
+#map.deep:not(.zoomed) .hit:hover{fill:rgba(31,58,95,.07)}
+#map .mk{cursor:pointer;outline:none}
+#map .mks{transform:scale(var(--k,1))}
+#map .mk circle{fill:#1f3a5f;stroke:#fff;stroke-width:1.6}
+#map .mk .mn{font:700 10.5px var(--body);fill:#fff;text-anchor:middle;pointer-events:none}
+#map .mk .ml{font:700 11px var(--display);fill:#16263b;paint-order:stroke;stroke:#f6ecd0;stroke-width:4px;stroke-linejoin:round}
+#map .mk.on circle,#map .mk:hover circle,#map .mk:focus-visible circle{fill:var(--brass);stroke:#16263b}
+#map .mk.on .mn,#map .mk:hover .mn,#map .mk:focus-visible .mn{fill:#16263b}
+#map .mk.on .ml{font-size:13px}
+@media (max-width:900px){
+  html,body{height:auto}
+  .app{grid-template-columns:1fr;height:auto}
+  .mapwrap{height:auto;aspect-ratio:1/1}
+  aside{border-left:0;border-top:3px solid #0d1826;overflow:visible}
+}
+@media (prefers-reduced-motion:reduce){#map .hit{transition:none}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="mapwrap">
+<!--MAP-->
+    <button class="back" id="back" type="button" hidden>← Ganze Stadt</button>
+    <p class="hint" id="hint">Viertel anklicken · Mausrad zoomt · Ziehen verschiebt</p>
+    <div class="opts" role="group" aria-label="Beschriftung"><button type="button" id="oSmall" aria-pressed="false" title="Kleine Namen ausblenden, nur die Viertel beschriften">Nur Viertelnamen</button></div>
+    <div class="zoom" role="group" aria-label="Zoom"><button type="button" id="zin" aria-label="Hineinzoomen" title="Hineinzoomen">+</button><button type="button" id="zout" aria-label="Herauszoomen" title="Herauszoomen">−</button><button type="button" id="zfit" class="fitb" aria-label="Ganze Ansicht" title="Ganze Ansicht">⤢</button></div>
+  </div>
+  <aside id="panel" aria-live="polite"></aside>
+</div>
+<script>
+const D=/*DATA*/;
+const SW={turm:'#b9ad98',kapitaen:'#d8c9a0',sattel:'#b79a72',leitern:'#c0714f',kai:'#8c6f55',enge:'#a79f90',fischer:'#cdb98a',ostfeld:'#b9c48a'};
+const map=document.getElementById('map'),panel=document.getElementById('panel'),back=document.getElementById('back'),hint=document.getElementById('hint');
+const FULL=[0,0,2050,2000];let vb=FULL.slice(),anim=0,cur=null;
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function setVB(v){vb=v;map.setAttribute('viewBox',v.map(n=>n.toFixed(1)).join(' '));if(typeof zoomUI==='function')zoomUI()}
+function zoomTo(t){
+  cancelAnimationFrame(anim);
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches){setVB(t);return}
+  const s=vb.slice(),t0=performance.now(),dur=550;
+  const step=now=>{let k=Math.min(1,(now-t0)/dur);k=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;setVB(s.map((a,i)=>a+(t[i]-a)*k));if(k<1)anim=requestAnimationFrame(step)};
+  anim=requestAnimationFrame(step);
+}
+function overview(){
+  const inn=D.filter(d=>!d.vor),out=D.filter(d=>d.vor);
+  const li=d=>`<li><button type="button" data-d="${d.id}"><i class="sw" style="background:${SW[d.id]}"></i><b>${esc(d.name)}</b><small>${d.geb} Gebäude</small><span class="wo">${esc(d.lage)}</span></button></li>`;
+  panel.innerHTML=`<h1>Baldir</h1><p class="sub">Hafenstadt an der Sichelbucht, von oben</p>
+  <dl class="facts"><div><dt>Gebäude</dt><dd>rund 780</dd></div><div><dt>Einwohner</dt><dd>rund 5.000</dd></div><div><dt>Vom Landtor zum Kai</dt><dd>47 m bergab</dd></div><div><dt>Zu Fuß</dt><dd>10 Minuten</dd></div></dl>
+  <p>Baldir ist in den Hang über der Bucht gebaut. Wer oben durch das Landtor kommt, geht Terrasse um Terrasse bergab und steht am Ende am Wasser. Klick auf ein Viertel in der Karte oder in der Liste: Die Karte zoomt hinein und zeigt, was dort wo steht.</p>
+  <h2>Von oben nach unten</h2><ul class="dl">${inn.map(li).join('')}</ul>
+  <h2>Vor der Mauer</h2><ul class="dl">${out.map(li).join('')}</ul>`;
+}
+function detail(d){
+  panel.innerHTML=`<h1>${esc(d.name)}</h1><p class="sub">${esc(d.lage)}</p>
+  <dl class="facts"><div><dt>Gebäude</dt><dd>${d.geb}</dd></div><div><dt>Einwohner</dt><dd style="font-size:17px">${esc(d.ew)}</dd></div><div class="wide"><dt>Höhe</dt><dd>${esc(d.hoehe)}</dd></div><div class="wide"><dt>Wer hier lebt</dt><dd>${esc(d.wer)}</dd></div></dl>
+  <p>${esc(d.bild)}</p>
+  <h2>Was hier ist</h2><ol class="pl">${d.items.map((i,n)=>`<li data-n="${n+1}" tabindex="0"><span class="n${i.kind==='s'?' s':''}">${n+1}</span><div><b>${esc(i.name)}</b><span>${esc(i.text)}</span></div></li>`).join('')}</ol>
+  <div class="key"><span><i style="background:#7a3b2e;border-radius:2px"></i>Wichtiges Gebäude</span><span><i style="background:#e2a93b;border-radius:2px;border-color:#16263b"></i>Geschäft, Gasthaus, Werkstatt</span><span><i style="background:#1f3a5f"></i>Nummer auf der Karte</span></div>`;
+  panel.scrollTop=0;
+}
+function scaleMarks(t){const r=map.getBoundingClientRect();const s=(r.width||1)/t[2];map.style.setProperty('--k',Math.max(.15,Math.min(1.6,1.85/s)).toFixed(3))}
+function fit(b){
+  const r=map.getBoundingClientRect(),ar=(r.width||1)/(r.height||1);let[x,y,w,h]=b;
+  if(w/h<ar){const nw=h*ar;x-=(nw-w)/2;w=nw}else{const nh=w/ar;y-=(nh-h)/2;h=nh}
+  return[x,y,w,h];
+}
+function show(id,push){
+  const d=D.find(x=>x.id===id)||null;cur=d;
+  map.classList.toggle('zoomed',!!d);
+  map.querySelectorAll('.hit').forEach(h=>h.classList.toggle('sel',!!d&&h.dataset.d===d.id));
+  map.querySelectorAll('.detail').forEach(g=>g.classList.toggle('on',!!d&&g.dataset.d===d.id));
+  back.hidden=!d;hint.hidden=!!d;
+  if(d){detail(d);const t=fit(d.bbox);scaleMarks(t);zoomTo(t)}else{overview();zoomTo(fit(FULL))}
+  if(push){try{history.replaceState(null,'',d?'#'+d.id:location.pathname+location.search)}catch(e){location.hash=d?d.id:''}}
+}
+function mark(n,scroll){
+  map.querySelectorAll('.detail.on .mk').forEach(m=>m.classList.toggle('on',m.dataset.n==n));
+  panel.querySelectorAll('.pl li').forEach(l=>{const on=l.dataset.n==n;l.classList.toggle('on',on);if(on&&scroll)l.scrollIntoView({block:'nearest',behavior:'smooth'})});
+}
+map.addEventListener('click',e=>{
+  if(moved){moved=false;return}
+  const mk=e.target.closest('.mk');if(mk){mark(mk.dataset.n,true);return}
+  const h=e.target.closest('.hit');if(h){show(h.dataset.d,true)}
+});
+map.addEventListener('keydown',e=>{const mk=e.target.closest('.mk');if(mk&&(e.key==='Enter'||e.key===' ')){e.preventDefault();mark(mk.dataset.n,true)}});
+panel.addEventListener('click',e=>{
+  const b=e.target.closest('button[data-d]');if(b){show(b.dataset.d,true);return}
+  const l=e.target.closest('.pl li');if(l)mark(l.dataset.n,false);
+});
+panel.addEventListener('mouseover',e=>{const l=e.target.closest('.pl li');if(l)mark(l.dataset.n,false)});
+panel.addEventListener('keydown',e=>{const l=e.target.closest('.pl li');if(l&&(e.key==='Enter'||e.key===' ')){e.preventDefault();mark(l.dataset.n,false)}});
+back.addEventListener('click',()=>show(null,true));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&cur)show(null,true)});
+addEventListener('hashchange',()=>show(location.hash.slice(1),false));
+addEventListener('resize',()=>{const t=fit(cur?cur.bbox:FULL);scaleMarks(t);setVB(t)});
+map.setAttribute('preserveAspectRatio','xMidYMid meet');
+/* ---- frei zoomen und verschieben: Mausrad, Ziehen, zwei Finger, Knöpfe, Tasten + und - ---- */
+let moved=false;const MINW=70,PAD=260;
+const zin=document.getElementById('zin'),zout=document.getElementById('zout'),zfit=document.getElementById('zfit');
+function home(){return fit(cur?cur.bbox:FULL)}
+function maxW(){return fit(FULL)[2]}
+function clampVB(v){
+  let[x,y,w,h]=v;const r=map.getBoundingClientRect(),ar=(r.width||1)/(r.height||1);
+  w=Math.max(MINW,Math.min(maxW(),w));h=w/ar;
+  const cx=Math.max(FULL[0]-PAD+w/2>FULL[0]+FULL[2]/2?FULL[0]+FULL[2]/2:FULL[0]-PAD+w/2,Math.min(FULL[0]+FULL[2]+PAD-w/2<FULL[0]+FULL[2]/2?FULL[0]+FULL[2]/2:FULL[0]+FULL[2]+PAD-w/2,x+w/2));
+  const cy=Math.max(FULL[1]-PAD+h/2>FULL[1]+FULL[3]/2?FULL[1]+FULL[3]/2:FULL[1]-PAD+h/2,Math.min(FULL[1]+FULL[3]+PAD-h/2<FULL[1]+FULL[3]/2?FULL[1]+FULL[3]/2:FULL[1]+FULL[3]+PAD-h/2,y+h/2));
+  return[cx-w/2,cy-h/2,w,h];
+}
+function pt(cx,cy){const r=map.getBoundingClientRect();return[vb[0]+(cx-r.left)/(r.width||1)*vb[2],vb[1]+(cy-r.top)/(r.height||1)*vb[3]]}
+function zoomAt(cx,cy,f,smooth){
+  cancelAnimationFrame(anim);
+  const[px,py]=pt(cx,cy),w=Math.max(MINW,Math.min(maxW(),vb[2]*f)),k=w/vb[2];
+  const t=clampVB([px-(px-vb[0])*k,py-(py-vb[1])*k,w,vb[3]*k]);
+  scaleMarks(t);if(smooth)zoomTo(t);else setVB(t);
+}
+function centre(){const r=map.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2]}
+function zoomUI(){zin.disabled=vb[2]<=MINW+.5;zout.disabled=vb[2]>=maxW()-.5;const hw=home()[2];map.style.setProperty('--lz',Math.max(.25,Math.min(1,Math.pow(vb[2]/hw,.7))).toFixed(3));map.classList.toggle('deep',vb[2]<maxW()/2)}
+{const L=[...map.querySelectorAll('text.lab,text.out')],S=L.map(el=>getComputedStyle(el).fontSize);L.forEach((el,i)=>el.style.setProperty('--fs',S[i]));map.classList.add('lz')}
+map.addEventListener('wheel',e=>{e.preventDefault();const d=e.deltaMode===1?e.deltaY*32:e.deltaY;zoomAt(e.clientX,e.clientY,Math.exp(Math.max(-240,Math.min(240,d))*.0016),false)},{passive:false});
+zin.addEventListener('click',()=>{const c=centre();zoomAt(c[0],c[1],1/1.6,true)});
+zout.addEventListener('click',()=>{const c=centre();zoomAt(c[0],c[1],1.6,true)});
+zfit.addEventListener('click',()=>{const t=home();scaleMarks(t);zoomTo(t)});
+addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('input,textarea'))return;const c=centre();if(e.key==='+'||e.key==='='){zoomAt(c[0],c[1],1/1.4,true)}else if(e.key==='-'){zoomAt(c[0],c[1],1.4,true)}else if(e.key==='0'){zfit.click()}});
+const ptrs=new Map();let start=null,pinch=null;
+map.addEventListener('pointerdown',e=>{
+  if(e.pointerType==='mouse'&&e.button!==0)return;
+  ptrs.set(e.pointerId,[e.clientX,e.clientY]);cancelAnimationFrame(anim);
+  if(ptrs.size===1){start={x:e.clientX,y:e.clientY,vb:vb.slice(),drag:false};moved=false}
+  else if(ptrs.size===2){const a=[...ptrs.values()];pinch={d:Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1])||1};start=null;moved=true;map.classList.add('drag')}
+});
+map.addEventListener('pointermove',e=>{
+  if(!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,[e.clientX,e.clientY]);
+  if(pinch&&ptrs.size>=2){
+    const a=[...ptrs.values()],d=Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1])||1,mx=(a[0][0]+a[1][0])/2,my=(a[0][1]+a[1][1])/2;
+    zoomAt(mx,my,pinch.d/d,false);pinch.d=d;return;
+  }
+  if(!start)return;const dx=e.clientX-start.x,dy=e.clientY-start.y;
+  if(!start.drag){if(Math.hypot(dx,dy)<5)return;start.drag=true;moved=true;map.classList.add('drag');try{map.setPointerCapture(e.pointerId)}catch(_){}}
+  const r=map.getBoundingClientRect(),s=start.vb;
+  setVB(clampVB([s[0]-dx/(r.width||1)*s[2],s[1]-dy/(r.height||1)*s[3],s[2],s[3]]));
+});
+function up(e){
+  ptrs.delete(e.pointerId);
+  if(ptrs.size<2)pinch=null;
+  if(ptrs.size===0){start=null;map.classList.remove('drag');if(moved)setTimeout(()=>{moved=false},0)}
+  else if(ptrs.size===1){const a=[...ptrs.values()][0];start={x:a[0],y:a[1],vb:vb.slice(),drag:true}}
+}
+map.addEventListener('pointerup',up);map.addEventListener('pointercancel',up);
+for(const [id,cls] of [['oSmall','nosmall']]){
+  const b=document.getElementById(id);let on=false;
+  try{on=localStorage.getItem('baldir-'+cls)==='1'}catch(e){}
+  const set=v=>{on=v;map.classList.toggle(cls,v);b.setAttribute('aria-pressed',String(v));try{localStorage.setItem('baldir-'+cls,v?'1':'0')}catch(e){}};
+  set(on);b.addEventListener('click',()=>set(!on));
+}
+show(location.hash.slice(1),false);
+</script>
+</body>
+</html>

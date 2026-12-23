@@ -1,5 +1,8 @@
 # Der Hafen (Baldir)
 
+**Lage:** Viertel Der Kai, Nr. 7 bis 14 auf der Skizze; das Flüchtlingslager
+liegt in der Enge am Nordkai (→ `Stadt/Baldir/Beschreibung.md`).
+
 Zwei Molen aus schwarzem Basalt, Fischerboote, ein Handelskai,
 Möwengeschrei. Morgens Fischmarkt (laut, glitschig, großartig).
 
