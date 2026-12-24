@@ -4,7 +4,7 @@ Stand: 24. Dezember 2026 · von Christoph freigegeben und in Stadtbeschreibung, 
 
 ## Die Idee in drei Sätzen
 
-Das Stadtbild mit dem Fest bleibt, wie es ist: Es zeigt die runde **Altstadt** auf dem Hügel. Die Silbra fließt jetzt in einer großen Schleife um diesen Hügel herum, so wie die Aare um die Altstadt von Bern, und auf der Landzunge und an den drei Ufern ist rundherum die große Stadt gewachsen. Die äußere **Ringmauer** ist ein eckiges Vieleck mit einem schmalen Kopf im Norden und einer Zunge nach Osten zum See.
+Das Stadtbild mit dem Fest bleibt, wie es ist: Es zeigt die runde **Altstadt** auf dem Hügel. Die Silbra fließt in einer großen Schleife um diesen Hügel herum, so wie die Aare um die Altstadt von Bern, und auf der Landzunge und an den drei Ufern ist rundherum die große Stadt gewachsen. Die äußere **Ringmauer** ist ein eckiges Vieleck mit einem schmalen Kopf im Norden und einer Zunge nach Osten zum See.
 
 ## Thalendor auf einen Blick
 
