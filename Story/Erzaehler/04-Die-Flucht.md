@@ -37,8 +37,11 @@ Was die Flucht trotzdem lebendig macht (kostet nur Zeit, nie Leben):
   Portal und hinaus auf den Festplatz. Wer sich durchschiebt, steht
   nach einer Runde draußen auf dem Markt; wer die Menge lenkt, bringt
   Gäste mit raus (→ Kapitel 2b, `Story/Erzaehler/02b-Evakuierung.md`).
-  Vom Markt geht es die Lindenallee hinunter zum Nordtor oder über die
-  Mühlenbrücke aus der Stadt.
+  Vom Markt geht es die Lindenallee hinauf, durch das Lindentor und
+  über die Kornstraße zum Nordtor (etwa 12 Minuten), oder über die
+  Steinbrücke, die die Thalendorer Mühlenbrücke nennen, und den
+  Mühlenweg zum Mühlentor aus der Stadt (etwa 7 Minuten). Die
+  1-km-Grenze liegt bei jedem Tor knapp vor der Ringmauer.
 - **Herzmoment:** Ein NPC (Mira, Baldric, die Wirtin Alma, ein alter
   Bauer, der nicht ohne seine Ziege geht) braucht Hilfe. Wer hilft,
   verliert **etwa eine halbe Stunde** – und rettet ein Leben.

@@ -23,7 +23,7 @@ Kampagnen-Projekt für Dungeons & Dragons. Synchronisiert über GitHub
 - **Dungeon/** – Der Dungeon „Hammerfeste im Grauhorn"
   - **Feinde/** – Dungeon-Gegner, gleiche Struktur wie oben
 - **Stadt/** – Die beiden Städte
-  - **Thalendor/** – Stadt des Fests (mit Unterordner **Orte/**)
+  - **Thalendor/** – Stadt des Fests, eine große Stadt mit runder Altstadt in der Flussschleife (mit Unterordner **Orte/**); unter **Stadtplan/** die Beschreibung der ganzen Stadt `Thalendor-Stadtplan.md`, die Skizze von oben `Thalendor-Skizze-von-oben.png` und die anklickbare Karte `Thalendor-Karte-anklickbar.html`, beides neu erzeugen mit `Stadtplan/Werkzeug/thalendor_karte.py`
   - **Baldir/** – Stadt am Meer, in den Hang über der Sichelbucht gebaut (mit Unterordner **Orte/**); Skizze von oben `Baldir-Skizze-von-oben.png`, anklickbare Karte `Baldir-Karte-anklickbar.html`, beides neu erzeugen mit `Werkzeug/baldir-erzeugen.py`
 - **Quests/** – Haupt- und Nebenquests
 - **Belohnungen/** – Belohnungen; seltene Gegenstände je mit Unterordner **Effekte/**

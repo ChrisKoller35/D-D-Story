@@ -23,8 +23,10 @@ dieser Morgen kehrt in Kapitel 3 zurück.
 
 Datei: `Story/Erzaehler/Karten/Karte-Thalendor-KI.png` (zum Herzeigen am Tisch).
 
+Das Bild zeigt die **Altstadt** von Thalendor auf dem Hügel in der Flussschleife, also den Teil der Stadt, in dem das Fest spielt. Rundherum liegt die große Stadt mit der Ringmauer (→ `Stadt/Thalendor/Stadtplan/Thalendor-Stadtplan.md`, mit Skizze der ganzen Stadt und anklickbarer Karte).
+
 **Was auf dem Bild zu sehen ist:**
-- **Haupttor** oben mit zwei Rundtürmen, Straße nach Hirsefurt: Die Torwachen kennen Thea und schicken die Kutsche am Abend vor dem Fest die Lindenallee hinauf zu Baldric vor der Festhalle (→ Kapitel 0.5).
+- **Lindentor** oben mit zwei Rundtürmen, früher das Haupttor, heute mitten in der Stadt: Dahinter führt die Kornstraße durch das Laubenviertel zum Nordtor und weiter nach Hirsefurt. Durch dieses Tor kam die Kutsche am Abend vor dem Fest zu Baldric vor der Festhalle (→ Kapitel 0.5).
 - **Treppe und Lindenallee** vom Tor hinunter zum Markt: tagsüber spielen hier die Musikanten.
 - **Marktplatz** in der Mitte mit dem Brunnen der Drei Mühlen, dem Erntealtar am Nordrand und den Buden rundherum: Hier eröffnet Baldric um 10 Uhr die Festspiele, hier läuft die **Ferkeljagd** zwischen den Ständen, dazu der Flinke Pit mit dem Hütchenspiel (→ `Stadt/Thalendor/Orte/Marktplatz.md`, `01b-Festspiele.md`).
 - **Große Festhalle** oben rechts, das größte Gebäude der Stadt, mit dem Festplatz davor (ab 17–18 Uhr): Bühne im Norden, großes Portal im Süden, Fensterreihe nach Westen, Dienstbotentür hinter der Bühne in die Gasse. Auf dem Festplatz vor dem Portal findet um 16 Uhr das **Tauziehen gegen die Stadtwache** statt, Baldrics Abschluss der Spiele (→ `Stadt/Thalendor/Orte/Festhalle.md`, `01b-Festspiele.md`). Hinter der Halle der **Hof mit Kellerrampe und Scheune**: Hier kommt der Kellerausgang heraus, den Vorgazhul nie versiegelt (→ Kapitel 2b).
@@ -32,13 +34,14 @@ Datei: `Story/Erzaehler/Karten/Karte-Thalendor-KI.png` (zum Herzeigen am Tisch).
 - **Tempel** oben links mit dem hohen Turm.
 - **Brauerei** links mit Kesseln, Fässern und Bierwagen: Brauerin Thea, ihr Dunkelbier gibt es abends in der Festhalle. Im Hof das erste Spiel des Tages, **„Der Anstich"**.
 - **Festplatz** unten mit Bühne, Maibaum, Tischen und Zelten: der zweite große Platz der Festspiele. Neben der Bühne steht **„Hau den Lukas"**, auf der Bühne läuft um 14 Uhr die **offene Bühne** mit Abstimmung, und das gelbe Zelt daneben gehört dem **Wanderzirkus Flimm** mit **„Zillis Seil"**.
-- **Fluss und Steinbrücke** unten links; flussaufwärts im Westen liegen die **drei Mühlen** des Mühlenviertels, dahinter der **Wald**: 2–3 Stunden hinein liegt das Räuberlager (→ Szenario E).
-- Außerhalb der Mauer Felder, Gehöfte und der Wald.
+- **Fluss und Steinbrücke** unten links; am anderen Ufer im Westen liegen die **drei Mühlen** des Mühlenviertels, hinter dem Mühlentor der **Wald**: 2–3 Stunden hinein liegt das Räuberlager (→ Szenario E).
+- Außerhalb der Alten Mauer der grüne Hang hinunter zur Silbra und dahinter die große Stadt; Felder, Gehöfte und der Wald liegen vor der Ringmauer.
 
 **Nur für dich:** Der Leylinien-Knoten liegt tief unter Festhalle und halbem
 Marktplatz; er ist auf dem Bild nicht markiert, und niemand in Thalendor
-weiß davon. Die sechs Viertel (Lindenallee, Marktviertel, Mühlenviertel,
-Gerbergasse, Unterstadt, Höfe am Stadtrand) zählen bei der Evakuierung der
+weiß davon. Die Viertel (Altstadt mit Lindenallee, Marktviertel und Am
+Festplatz; Kornhöfe, Laubenviertel, Speicherufer, Mühlenviertel,
+Gerbergasse, Fischerviertel, Unterstadt; Höfe am Stadtrand) zählen bei der Evakuierung der
 Stadt (→ `Story/Erzaehler/02b-Evakuierung.md`).
 
 ## Stimmung & Ablauf

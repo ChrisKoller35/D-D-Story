@@ -105,7 +105,10 @@ Andere Wege stehen unten bei den Szenarien.
 ## Szene 2: Durchs Tor zu Baldric
 
 Es dämmert, als die Kutsche das **Nordtor** von Thalendor erreicht
-(→ Kapitel 1, Karte, Nr. 1). Am Tor herrscht Betrieb: Fackeln werden
+(→ `Stadt/Thalendor/Stadtplan/Thalendor-Stadtplan.md`, Skizze Nr. 21).
+Thalendor ist eine große Stadt: Schon von Weitem sieht man die lange
+Ringmauer mit ihren eckigen Türmen und dahinter, auf dem Hügel in der
+Flussschleife, die Dächer der Altstadt. Am Tor herrscht Betrieb: Fackeln werden
 gesteckt, Lichterketten gespannt, Bauernwagen mit Ähren und Kürbissen
 stauen sich.
 
@@ -117,19 +120,28 @@ stauen sich.
 > Fässern, auf eure Waffen, und einer von ihnen pfeift leise durch die
 > Zähne. „Das hast du nicht allein gemacht, Glutfaust." Thea lacht nur.
 > Die Wachen schauen sich kurz an, dann treten sie zur Seite: „Fahrt
-> durch. Gleich hoch zum Hauptmann, der steht oben am Markt vor der
-> Halle und kommandiert heute alles, was eine Weste trägt. Dem gehören
-> die hier." Einer nickt zu den Räubern.
+> durch. Immer geradeaus, unterm Stundenturm durch und hinauf in die
+> Altstadt. Der Hauptmann steht oben vor der Halle und kommandiert
+> heute alles, was eine Weste trägt. Dem gehören die hier." Einer nickt
+> zu den Räubern.
 
 Die Torwachen sind einfache Stadtwächter, die Thea seit Jahren kennen
 (jeder in Thalendor kennt Thea). Sie stellen keine Fragen, die Thea
 nicht schon lauter beantwortet hat, und schicken die Kutsche samt
-Gefangenen die **Lindenallee hinauf**. Fragt man sie nach den Räubern:
+Gefangenen in die **Altstadt hinauf**. Fragt man sie nach den Räubern:
 „Seit dem Sommer. Börsen, Würste, eine Kiste Nägel. Für den Wald haben
 wir keine Leute, und morgen schon gar nicht." (Haken für Kapitel 1,
 Szenario E: Der Rest der Bande sitzt noch im Lager.)
 
-**Vor der Festhalle.** Oben am Markt, vor dem großen Portal der
+**Durch die Stadt.** Die Fahrt dauert eine gute Viertelstunde und
+zeigt den Helden, wie groß Thalendor ist: durch Vorwerk und Nordtor,
+über den langen **Kornmarkt**, auf dem die Erntewagen in Reihen stehen,
+unter dem **Stundenturm** mit der großen Uhr hindurch, die **Kornstraße**
+entlang zwischen den Bogengängen des Laubenviertels, an den
+Figurenbrunnen vorbei und schließlich durch das **Lindentor** mit den
+zwei Rundtürmen in die Altstadt.
+
+**Vor der Festhalle.** Oben in der Altstadt, vor dem großen Portal der
 Festhalle, steht **Hauptmann Baldric** in Festweste auf einer
 umgedrehten Kiste, Listen in der Hand, und koordiniert alles auf
 einmal: Wachleute, Helfer, Lichterketten, den Kürbiswagen, der auf
