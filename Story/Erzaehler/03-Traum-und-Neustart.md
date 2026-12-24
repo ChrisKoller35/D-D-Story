@@ -231,7 +231,7 @@ die ganze Gruppe, und es wird nur Überlebenden angeboten.
 ### Szenario I · 🔀 Ganz anders: Sie reisen einfach ab, ohne jemanden zu warnen
 
 Hart, aber möglich. Die Helden überleben, die Stadt nicht: Der
-Weltenfinsternis trifft alle 3.000 Menschen. Spiele Kapitel 4 normal,
+Weltenfinsternis trifft alle gut 20.000 Menschen der Stadt. Spiele Kapitel 4 normal,
 aber lass es wirken: Flüchtlinge gibt es kaum, und im Finale
 erwachen sechs Schattendiener mit bekannten Gesichtern. Die einzige
 Chance, das wiedergutzumachen, ist Phaes Wunder nach dem Sieg
