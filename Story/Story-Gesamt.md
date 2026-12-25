@@ -6,21 +6,6 @@ Szenarien pro Abschnitt stehen in den Kapiteln unter `Story/Erzaehler/`.
 
 ---
 
-## Vorspiel: Rast in Hirsefurt
-
-Vor einem Monat kämpften die Helden in der **Schlacht am Rabenpass**
-im hohen Norden. Jetzt sind sie auf der Durchreise nach Süden, zum
-Kontinent **Seranth**, und ziehen seit einem Monat gemütlich von Dorf
-zu Dorf; sie sind vollständig erholt (volle HP, alle Slots, ein
-Inspirationswürfel pro Spieler). Bei einer Rast im Dorf **Hirsefurt** drückt ihnen
-**Tamo** (Baldrics Neffe, Ende zwanzig) einen Flyer fürs Fest in die Hand und erzählt nebenbei
-von kleinen Überfällen in letzter Zeit. Die Helden entscheiden selbst,
-zum Fest zu gehen.
-
-- Erzähler-Kapitel: `Story/Erzaehler/00-Vorspiel-Hirsefurt.md`
-- Handout (Fest-Flyer): `Story/Spieler/Handout-Fest-Einladung.md`
-  (Bild zum Herzeigen: `Story/Spieler/Festflyer-Thalendor.png`)
-
 ## Kapitel 0.5: Der Weg nach Thalendor
 
 Auf der Straße nach Thalendor wird die Kutsche der **Brauerin Thea**
@@ -224,3 +209,26 @@ Toten von Thalendor** zurückholen, das vollkommene Ende.
 enthält deshalb **mehrere Szenarien**, was passieren könnte, und wie du
 darauf reagierst. Kapitel 2 hat zusätzlich eine Tabelle mit
 **Schnellantworten auf verrückte Spielerideen**.
+
+---
+
+## Aktuell nicht mehr benötigt
+
+Abschnitte, die aus der Hauptgeschichte herausgenommen wurden, um die
+Kampagne zu kürzen. Die zugehörigen Erzähler-Kapitel bleiben im Ordner
+`Story/Erzaehler/` erhalten und können jederzeit wieder eingehängt werden.
+
+### Vorspiel: Rast in Hirsefurt (herausgenommen am 25.12.2026)
+
+Vor einem Monat kämpften die Helden in der **Schlacht am Rabenpass**
+im hohen Norden. Jetzt sind sie auf der Durchreise nach Süden, zum
+Kontinent **Seranth**, und ziehen seit einem Monat gemütlich von Dorf
+zu Dorf; sie sind vollständig erholt (volle HP, alle Slots, ein
+Inspirationswürfel pro Spieler). Bei einer Rast im Dorf **Hirsefurt** drückt ihnen
+**Tamo** (Baldrics Neffe, Ende zwanzig) einen Flyer fürs Fest in die Hand und erzählt nebenbei
+von kleinen Überfällen in letzter Zeit. Die Helden entscheiden selbst,
+zum Fest zu gehen.
+
+- Erzähler-Kapitel: `Story/Erzaehler/00-Vorspiel-Hirsefurt.md`
+- Handout (Fest-Flyer): `Story/Spieler/Handout-Fest-Einladung.md`
+  (Bild zum Herzeigen: `Story/Spieler/Festflyer-Thalendor.png`)
